@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Camilo Valencia — Performance Video Ads &amp; Contenido Vertical</title>
+  <meta name="description" content="Especialista en Video Ads, Contenido Vertical (9:16), Hooks y Test A/B para infoproductos, marcas y startups. 2.6% CTR promedio · Ex-Energía Nutritiva · Ex-Platzi." />
+  <meta property="og:title" content="Camilo Valencia — Performance Video Ads & Contenido Vertical" />
+  <meta property="og:description" content="Video Ads de respuesta directa, hooks en 3 segundos, variaciones A/B e IA generativa. 2.6% CTR promedio · 15+ años en producción audiovisual." />
+  <meta property="og:image" content="assets/camilo-portrait.jpg" />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#0B0B0B" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&family=DM+Sans:ital,opsz,wght@0,9..40,300..600;1,9..40,300..500&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Subtle cinema film grain overlay -->
+  <div class="grain" aria-hidden="true"></div>
+
+  <!-- Minimal sticky topbar -->
+  <nav class="nav" aria-label="Navegación principal">
+    <a href="#top" class="nav__brand ul" data-magnetic>CAMILO VALENCIA</a>
+    <div class="nav__links">
+      <a href="#ads" class="ul" data-magnetic>Video Ads</a>
+      <a href="#sistema" class="ul" data-magnetic>Sistema</a>
+      <a href="#experiencia" class="ul" data-magnetic>Experiencia</a>
+      <a href="#contacto" class="nav__cta" data-magnetic>Hablemos</a>
+    </div>
+    <button class="nav__burger" id="navBurger" type="button" aria-label="Abrir menú" aria-expanded="false">
+      <span></span>
+      <span></span>
+    </button>
+  </nav>
+
+  <!-- Mobile full-screen drawer -->
+  <div class="drawer" id="mobileDrawer" aria-hidden="true">
+    <a href="#ads" class="drawer__link">Video Ads</a>
+    <a href="#sistema" class="drawer__link">Sistema</a>
+    <a href="#experiencia" class="drawer__link">Experiencia</a>
+    <a href="#contacto" class="drawer__link">Hablemos</a>
+    <a href="assets/Camilo_Valencia_CV.pdf" download class="drawer__cv">Descargar CV (PDF) ↗</a>
+  </div>
+
+  <main id="top">
+    <!-- ================= HERO (Editorial Cinema) ================= -->
+    <header class="hero">
+      <video
+        class="hero__bg"
+        id="heroBgVideo"
+        autoplay
+        muted
+        loop
+        playsinline
+        preload="metadata"
+        poster="assets/thumbs/showreel.jpg"
+      >
+        <source src="assets/reel-bg.mp4" type="video/mp4" />
+      </video>
+
+      <div class="hero__content">
+        <div class="hero__meta">
+          <div class="hero__role">
+            <span class="lab">Performance Video Ads &amp; Contenido Vertical</span>
+            <span class="lab mute">Bogotá · Remoto LATAM &amp; Global</span>
+          </div>
+
+          <button
+            type="button"
+            class="hero__reel-btn mag"
+            id="openReelBtn"
+            data-cursor="Ver Reel"
+            data-magnetic
+          >
+            <span class="play-tri" aria-hidden="true"></span>
+            <span>Ver Reel con sonido</span>
+          </button>
+
+          <div class="hero__status lab">
+            <span class="dot" aria-hidden="true"></span>
+            <span>Disponible ahora</span>
+          </div>
+        </div>
+
+        <h1 class="hero__name" id="kineticName" aria-label="Camilo Valencia"></h1>
+      </div>
+    </header>
+
+    <!-- ================= PROOF METRICS BAR ================= -->
+    <section class="metrics" aria-label="Resultados clave">
+      <div class="metrics__item reveal">
+        <span class="metrics__val">2.6% CTR</span>
+        <span class="metrics__lbl">Promedio en campañas Paid Media</span>
+      </div>
+      <div class="metrics__item reveal">
+        <span class="metrics__val">15+ Años</span>
+        <span class="metrics__lbl">Producción audiovisual &amp; edición</span>
+      </div>
+      <div class="metrics__item reveal">
+        <span class="metrics__val">Energía Nutritiva</span>
+        <span class="metrics__lbl">Video Ads para María Montemayor</span>
+      </div>
+      <div class="metrics__item reveal">
+        <span class="metrics__val">Ex-Platzi</span>
+        <span class="metrics__lbl">+100 cursos &amp; lanzamientos digitales</span>
+      </div>
+    </section>
+
+    <!-- ================= VIDEO ADS SHOWCASE (9:16 SPOTLIGHT GRID) ================= -->
+    <section id="ads" class="section">
+      <div class="sh reveal">
+        <div>
+          <span class="lab mute">Portafolio Seleccionado</span>
+          <h2>Video Ads &amp; Vertical</h2>
+        </div>
+
+        <div class="filters" role="tablist" aria-label="Filtrar piezas por categoría">
+          <button type="button" class="filter is-active" data-filter="all" role="tab" aria-selected="true" data-magnetic>
+            Todos <span>(7)</span>
+          </button>
+          <button type="button" class="filter" data-filter="ads" role="tab" aria-selected="false" data-magnetic>
+            Video Ads &amp; Hooks <span>(5)</span>
+          </button>
+          <button type="button" class="filter" data-filter="ai" role="tab" aria-selected="false" data-magnetic>
+            Ads con IA <span>(2)</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="ads-grid" id="adsGrid">
+        <!-- Cards injected cleanly from JS data so modal stays 100% synced -->
+      </div>
+
+      <!-- Compact secondary index (16:9 horizontal pieces, editorial list with hover preview) -->
+      <div class="sub-index-wrap reveal">
+        <div class="sub-index-head">
+          <span class="lab mute">Otros formatos seleccionados (16:9)</span>
+          <span class="lab mute">Clic para reproducir</span>
+        </div>
+        <div class="index" id="extraIndex"></div>
+      </div>
+    </section>
+
+    <!-- ================= SYSTEM / HOW I WORK (Elastic Kinetic Typography) ================= -->
+    <section id="sistema" class="do" aria-label="Sistema de producción de anuncios">
+      <div class="do__intro reveal">
+        <span class="lab mute">Cómo trabajo</span>
+        <p class="do__lead">Cada pieza se diseña como un experimento medible: gancho rápido, retención limpia y variaciones listas para escalar en Meta, TikTok y YouTube.</p>
+      </div>
+
+      <div class="do__list">
+        <a href="#contacto" class="do__row reveal" data-cursor="Escalar">
+          <span class="do__num lab mute">01</span>
+          <span class="w">Hooks 0–3s</span>
+          <span class="tag">Detener el scroll y subir el Thumbstop Rate</span>
+        </a>
+        <a href="#contacto" class="do__row reveal" data-cursor="Escalar">
+          <span class="do__num lab mute">02</span>
+          <span class="w">Test A/B</span>
+          <span class="tag">3 a 5 variantes por anuncio para bajar tu CPA</span>
+        </a>
+        <a href="#contacto" class="do__row reveal" data-cursor="Escalar">
+          <span class="do__num lab mute">03</span>
+          <span class="w">Edición + IA</span>
+          <span class="tag">Premiere, After Effects · Runway, Kling, Veo, ElevenLabs</span>
+        </a>
+        <a href="#contacto" class="do__row reveal" data-cursor="Escalar">
+          <span class="do__num lab mute">04</span>
+          <span class="w">Conversión</span>
+          <span class="tag">Direct Response probado en lanzamientos e infoproductos</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- ================= EXPERIENCE & PROFILE (vaca.design clarity + B&W portrait) ================= -->
+    <section id="experiencia" class="exp-section">
+      <div class="exp-grid">
+        <!-- Sticky left column with B&W portrait + bio + CV/LinkedIn CTAs -->
+        <aside class="exp-aside reveal">
+          <div class="portrait">
+            <img src="assets/camilo-portrait.jpg" alt="Retrato editorial de Camilo Valencia en blanco y negro" loading="lazy" />
+          </div>
+
+          <span class="lab mute exp-kicker">Perfil &amp; Enfoque</span>
+          <h2 class="exp-title">Más de 15 años convirtiendo atención en resultados.</h2>
+          <p class="exp-bio">
+            Asumo la edición y producción audiovisual desde el negocio: los objetivos de conversión, la audiencia y las métricas definen el guion visual y las herramientas, no al contrario. Combino narrativa publicitaria tradicional con IA generativa para producir más variaciones en menos tiempo sin perder criterio estético.
+          </p>
+
+          <div class="exp-actions">
+            <a href="assets/Camilo_Valencia_CV.pdf" download class="pill pill--solid mag" data-cursor="PDF" data-magnetic>
+              Descargar CV
+              <span aria-hidden="true">↓</span>
+            </a>
+            <a href="https://www.linkedin.com/in/visualvalencia" target="_blank" rel="noopener noreferrer" class="pill mag" data-cursor="LinkedIn" data-magnetic>
+              Ver LinkedIn
+              <span aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </aside>
+
+        <!-- Right column: crisp chronological experience timeline -->
+        <div class="exp-timeline">
+          <div class="exp-head reveal">
+            <span class="lab mute">Trayectoria</span>
+            <h3>Mi experiencia</h3>
+          </div>
+
+          <article class="job reveal">
+            <div class="job__top">
+              <div>
+                <h4>Realizador Audiovisual &amp; Especialista en Ads</h4>
+                <span class="job__company">Energía Nutritiva · María Montemayor</span>
+              </div>
+              <span class="job__date lab mute">May 2023 — 2026</span>
+            </div>
+            <p>
+              Responsable de postproducción para campañas de Paid Media orientadas a lanzamientos e infoproductos globales, sosteniendo un <strong>CTR promedio de 2.6%</strong> mediante iteración de hooks y pruebas A/B. Edición avanzada de módulos educativos optimizados para retención y tasa de finalización.
+            </p>
+          </article>
+
+          <article class="job reveal">
+            <div class="job__top">
+              <div>
+                <h4>Productor Audiovisual Comercial</h4>
+                <span class="job__company">Grupo ZEA</span>
+              </div>
+              <span class="job__date lab mute">2022 — 2023</span>
+            </div>
+            <p>
+              Montaje de trailers comerciales y piezas dinámicas de respuesta directa para marcas comerciales, diseñando estructuras visuales enfocadas en capturar atención en los primeros 3 segundos.
+            </p>
+          </article>
+
+          <article class="job reveal">
+            <div class="job__top">
+              <div>
+                <h4>Productor, Editor &amp; Streamer</h4>
+                <span class="job__company">Platzi (YC W15)</span>
+              </div>
+              <span class="job__date lab mute">2016 — 2021</span>
+            </div>
+            <p>
+              Producción audiovisual, edición y dirección técnica de streaming para la plataforma EdTech líder de Latinoamérica. Trabajo directo con expertos para transformar temas complejos en más de <strong>100 cursos y lanzamientos</strong> de alto impacto.
+            </p>
+          </article>
+
+          <article class="job reveal">
+            <div class="job__top">
+              <div>
+                <h4>YouTube Manager &amp; Productor Educativo</h4>
+                <span class="job__company">Canal Teleamiga · Univ. Los Libertadores</span>
+              </div>
+              <span class="job__date lab mute">2011 — 2015</span>
+            </div>
+            <p>
+              Optimización estratégica de canal de YouTube para crecimiento orgánico y retención, sumado a la realización integral de más de 100 cursos virtuales y piezas institucionales.
+            </p>
+          </article>
+
+          <!-- Clean toolstack block -->
+          <div class="stack reveal">
+            <div class="stack__row">
+              <span class="lab mute">Edición &amp; Color</span>
+              <span>Premiere Pro · After Effects · DaVinci Resolve · Photoshop · CapCut Pro · OBS</span>
+            </div>
+            <div class="stack__row">
+              <span class="lab mute">IA Audiovisual</span>
+              <span>Runway · Kling · Veo 3 · Higgsfield · Midjourney · Flux · ElevenLabs · Suno · Submagic</span>
+            </div>
+            <div class="stack__row">
+              <span class="lab mute">Formación &amp; Idiomas</span>
+              <span>Comunicación Social + Mercadeo y Publicidad · Intercambio BUAP (México) · Español nativo · Inglés B2</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= MONUMENTAL FOOTER (Tino + Vaca fusion) ================= -->
+  <footer id="contacto" class="footer">
+    <p class="footer__lead reveal">¿Tienes un lanzamiento, equipo o vacante donde necesites Video Ads que conviertan?</p>
+
+    <div class="footer__big reveal">
+      <span>Hablemos</span>
+      <a
+        href="https://wa.me/573057635072?text=Hola%20Camilo%2C%20vi%20tu%20portafolio%20de%20Video%20Ads%20y%20me%20gustar%C3%ADa%20hablar%20contigo."
+        target="_blank"
+        rel="noopener noreferrer"
+        class="footer__circle"
+        aria-label="Escribir a Camilo por WhatsApp"
+        data-cursor="WhatsApp"
+      >
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <line x1="7" y1="17" x2="17" y2="7"></line>
+          <polyline points="7 7 17 7 17 17"></polyline>
+        </svg>
+      </a>
+    </div>
+
+    <div class="footer__actions reveal">
+      <a
+        href="https://wa.me/573057635072?text=Hola%20Camilo%2C%20vi%20tu%20portafolio%20de%20Video%20Ads%20y%20me%20gustar%C3%ADa%20hablar%20contigo."
+        target="_blank"
+        rel="noopener noreferrer"
+        class="footer__btn footer__btn--solid mag"
+        data-cursor="WhatsApp"
+        data-magnetic
+      >
+        WhatsApp directo ↗
+      </a>
+      <a
+        href="mailto:visualvalencia@gmail.com"
+        class="footer__btn footer__btn--outline mag"
+        data-cursor="Email"
+        data-magnetic
+      >
+        visualvalencia@gmail.com
+      </a>
+      <button
+        type="button"
+        class="footer__btn footer__btn--outline mag"
+        id="copyEmailBtn"
+        data-cursor="Copiar"
+        data-magnetic
+      >
+        Copiar correo
+      </button>
+      <a
+        href="assets/Camilo_Valencia_CV.pdf"
+        download
+        class="footer__btn footer__btn--outline mag"
+        data-cursor="PDF"
+        data-magnetic
+      >
+        Descargar CV ↓
+      </a>
+    </div>
+
+    <div class="footer__bar">
+      <span>Camilo Valencia — Bogotá, Colombia · <time id="bogotaClock">--:--</time> COT</span>
+      <span class="footer__avail"><span class="dot" aria-hidden="true"></span>Remoto LATAM · USA · España</span>
+      <div class="footer__links">
+        <a href="https://www.linkedin.com/in/visualvalencia" target="_blank" rel="noopener noreferrer" class="ul" data-magnetic>LinkedIn</a>
+        <a href="https://be.net/visualvalencia" target="_blank" rel="noopener noreferrer" class="ul" data-magnetic>Behance</a>
+        <a href="https://drive.google.com/drive/folders/1DfHJcm6xiOnuvjHr-sg83CgrDENxqgx8?usp=sharing" target="_blank" rel="noopener noreferrer" class="ul" data-magnetic>Drive completo</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Hover floating preview for the 16:9 index -->
+  <div class="peek" id="peekBox" aria-hidden="true">
+    <img id="peekImg" src="" alt="" />
+  </div>
+
+  <!-- Cinema Video Modal (supports 9:16 vertical, 16:9 horizontal, native MP4 & Drive HD) -->
+  <div class="modal" id="videoModal" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="modalTitle">
+    <div class="modal__backdrop" id="modalBackdrop"></div>
+    <div class="modal__shell" id="modalShell">
+      <div class="modal__top">
+        <div class="modal__info">
+          <span class="modal__badge lab" id="modalBadge"></span>
+          <h3 id="modalTitle"></h3>
+        </div>
+        <button type="button" class="modal__close" id="modalCloseBtn" aria-label="Cerrar reproductor">
+          Cerrar ✕
+        </button>
+      </div>
+
+      <div class="modal__stage" id="modalStage">
+        <div class="modal__loader" id="modalLoader" aria-hidden="true">
+          <span></span>
+        </div>
+        <div class="modal__player" id="modalPlayer"></div>
+      </div>
+
+      <div class="modal__foot">
+        <p id="modalDesc"></p>
+        <a id="modalDriveLink" href="#" target="_blank" rel="noopener noreferrer" class="lab ul">
+          Abrir en Drive ↗
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
