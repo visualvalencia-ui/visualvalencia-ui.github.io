@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Camilo Valencia | Video Ads &amp; Contenido Vertical (Versión V2 · Estilo Carlos)</title>
+  <meta name="description" content="Portafolio de Camilo Valencia — Especialista en Video Ads, Contenido Vertical (9:16), Hooks y Test A/B. 2.6% CTR promedio · Ex-Energía Nutritiva · Ex-Platzi." />
+  <meta name="theme-color" content="#F3F2EE" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2311120C'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23FCFBF9' font-family='sans-serif' font-weight='700' font-size='26'%3ECV%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- ================= NAVBAR (Clean vaca.design layout) ================= -->
+  <header class="topbar">
+    <div class="container topbar__inner">
+      <a href="#inicio" class="brand">
+        <span class="brand__mark">CV</span>
+        <span class="brand__name">Camilo Valencia</span>
+      </a>
+
+      <nav class="nav" aria-label="Navegación principal">
+        <a href="#inicio">Inicio</a>
+        <a href="#trabajo">Mi trabajo</a>
+        <a href="#experiencia">Mi experiencia</a>
+        <a href="#contacto" class="btn btn--dark btn--sm">Escríbeme</a>
+      </nav>
+
+      <button class="burger" id="burgerBtn" type="button" aria-label="Abrir menú" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+    </div>
+
+    <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+      <a href="#inicio">Inicio</a>
+      <a href="#trabajo">Mi trabajo</a>
+      <a href="#experiencia">Mi experiencia</a>
+      <a href="#contacto">Escríbeme</a>
+      <a href="../assets/Camilo_Valencia_CV.pdf" download>Descargar CV (PDF)</a>
+    </div>
+  </header>
+
+  <main id="inicio">
+    <!-- ================= HERO (Clean, direct, high readability) ================= -->
+    <section class="hero">
+      <div class="container hero__grid">
+        <div class="hero__copy">
+          <div class="status-pill">
+            <span class="status-dot" aria-hidden="true"></span>
+            Disponible · Remoto LATAM, USA &amp; España
+          </div>
+          <p class="hero__overline">Hola, soy Camilo Valencia</p>
+          <h1>Video Ads y contenido vertical hechos para convertir.</h1>
+          <p class="hero__sub">
+            Más de 15 años en producción audiovisual. Vengo de liderar postproducción de campañas Paid Media para <strong>María Montemayor (2.6% CTR promedio)</strong> y producir <strong>+100 cursos en Platzi</strong>.
+          </p>
+
+          <div class="hero__actions">
+            <a href="#trabajo" class="btn btn--dark">Ver mis Video Ads</a>
+            <a href="#experiencia" class="btn btn--outline">Mi experiencia</a>
+            <a href="../assets/Camilo_Valencia_CV.pdf" download class="btn btn--ghost">Descargar CV ↓</a>
+          </div>
+        </div>
+
+        <div class="hero__media">
+          <div class="reel-card">
+            <img src="../assets/thumbs/showreel.jpg" alt="Showreel Camilo Valencia" />
+            <div class="reel-card__overlay">
+              <button type="button" class="reel-play" id="openReelBtn" aria-label="Reproducir Showreel completo">
+                <span class="reel-play__icon" aria-hidden="true"></span>
+                <span>Ver Showreel (60s)</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="hero__stats">
+            <div>
+              <strong>2.6% CTR</strong>
+              <span>Promedio Paid Media</span>
+            </div>
+            <div>
+              <strong>+100</strong>
+              <span>Cursos en Platzi</span>
+            </div>
+            <div>
+              <strong>15+ años</strong>
+              <span>Video &amp; Performance</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= MY WORK (Clean Rounded Cards + Context) ================= -->
+    <section id="trabajo" class="section">
+      <div class="container">
+        <div class="section__head">
+          <div>
+            <span class="kicker">Portafolio seleccionado</span>
+            <h2>Mis últimos proyectos</h2>
+            <p class="section__desc">
+              Piezas diseñadas para detener el scroll en los primeros 3 segundos, sostener retención y testear variaciones A/B en campañas reales.
+            </p>
+          </div>
+
+          <div class="tabs" role="tablist" aria-label="Categorías de video">
+            <button type="button" class="tab is-active" data-filter="all" role="tab" aria-selected="true">Todos (7)</button>
+            <button type="button" class="tab" data-filter="ads" role="tab" aria-selected="false">Video Ads &amp; Hooks (5)</button>
+            <button type="button" class="tab" data-filter="ai" role="tab" aria-selected="false">Ads con IA (2)</button>
+          </div>
+        </div>
+
+        <div class="work-grid" id="workGrid"></div>
+
+        <!-- Secondary horizontal work strip -->
+        <div class="extra-strip">
+          <div class="extra-strip__head">
+            <h3>Otros formatos (16:9)</h3>
+            <span>Producción comercial y E-learning</span>
+          </div>
+          <div class="extra-grid" id="extraGrid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= EXPERIENCE (vaca.design/experience signature clarity) ================= -->
+    <section id="experiencia" class="section section--tinted">
+      <div class="container exp-layout">
+        <aside class="exp-profile">
+          <div class="exp-photo">
+            <img src="../assets/camilo-portrait.jpg" alt="Camilo Valencia" loading="lazy" />
+          </div>
+          <span class="kicker">Sobre mi trabajo</span>
+          <h2>Más de 15 años creando video de impacto.</h2>
+          <p>
+            Asumo la edición y producción audiovisual como un proceso iterativo y medible, donde el objetivo comercial, la retención y el contexto definen las herramientas, no al contrario.
+          </p>
+          <p>
+            Combino ritmo publicitario tradicional con herramientas de IA generativa (Runway, Kling, Veo, ElevenLabs) para entregar más variaciones creativas en menos tiempo.
+          </p>
+
+          <div class="exp-links">
+            <a href="../assets/Camilo_Valencia_CV.pdf" download class="btn btn--dark">Descargar CV</a>
+            <a href="https://www.linkedin.com/in/visualvalencia" target="_blank" rel="noopener noreferrer" class="btn btn--outline">Ver mi LinkedIn ↗</a>
+          </div>
+        </aside>
+
+        <div class="timeline">
+          <h3 class="timeline__heading">Mi experiencia</h3>
+
+          <article class="timeline__item">
+            <div class="timeline__meta">
+              <span class="timeline__company">Energía Nutritiva · María Montemayor</span>
+              <span class="timeline__date">May 2023 — 2026</span>
+            </div>
+            <h4>Realizador Audiovisual &amp; Especialista en Ads</h4>
+            <p>
+              Lideré la postproducción de campañas masivas de Paid Media para lanzamientos e infoproductos globales, manteniendo un <strong>CTR promedio de 2.6%</strong> mediante hooks de 3 segundos y pruebas A/B. Estructuré y edité lecciones digitales optimizando retención y finalización.
+            </p>
+          </article>
+
+          <article class="timeline__item">
+            <div class="timeline__meta">
+              <span class="timeline__company">Grupo ZEA</span>
+              <span class="timeline__date">2022 — 2023</span>
+            </div>
+            <h4>Productor Audiovisual Comercial</h4>
+            <p>
+              Montaje de trailers comerciales y piezas dinámicas de respuesta directa para marcas reconocidas, diseñando aperturas visuales de alta retención para redes y pauta digital.
+            </p>
+          </article>
+
+          <article class="timeline__item">
+            <div class="timeline__meta">
+              <span class="timeline__company">Platzi (YC W15)</span>
+              <span class="timeline__date">2016 — 2021</span>
+            </div>
+            <h4>Productor, Editor &amp; Streamer</h4>
+            <p>
+              Producción audiovisual y dirección técnica de streaming para la mayor plataforma EdTech de Latinoamérica. Participé en la realización y postproducción de más de <strong>100 cursos online</strong> transformando temas técnicos complejos en recursos dinámicos.
+            </p>
+          </article>
+
+          <article class="timeline__item">
+            <div class="timeline__meta">
+              <span class="timeline__company">Canal Teleamiga · Univ. Los Libertadores</span>
+              <span class="timeline__date">2011 — 2015</span>
+            </div>
+            <h4>YouTube Manager &amp; Productor de Video Educativo</h4>
+            <p>
+              Optimización estratégica de canal de YouTube para aumentar alcance orgánico e interacción, junto con la producción integral de cursos virtuales interactivos y contenidos institucionales.
+            </p>
+          </article>
+
+          <div class="skills-card">
+            <h4>Herramientas y especialidades</h4>
+            <div class="chips">
+              <span>Video Ads (Meta / TikTok)</span>
+              <span>Hooks 0–3s &amp; Test A/B</span>
+              <span>Premiere Pro</span>
+              <span>After Effects</span>
+              <span>DaVinci Resolve</span>
+              <span>Runway · Kling · Veo 3</span>
+              <span>Midjourney · Higgsfield</span>
+              <span>ElevenLabs · Suno</span>
+              <span>Submagic · CapCut Pro</span>
+              <span>Inglés B2</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= VALUE / HOW I HELP (Clean 3-card grid) ================= -->
+    <section class="section">
+      <div class="container">
+        <div class="section__head">
+          <div>
+            <span class="kicker">Cómo puedo apoyar a tu equipo</span>
+            <h2>Enfoque 100% orientado a negocio</h2>
+          </div>
+        </div>
+
+        <div class="pillars">
+          <div class="pillar">
+            <span class="pillar__num">01</span>
+            <h3>Hooks que frenan el scroll</h3>
+            <p>Diseño los primeros 3 segundos con intención visual, subtítulos legibles y ritmo pensado para capturar atención en feed móvil.</p>
+          </div>
+          <div class="pillar">
+            <span class="pillar__num">02</span>
+            <h3>Variaciones A/B en volumen</h3>
+            <p>A partir de una misma grabación genero múltiples ganchos, ángulos y cierres para que tus campañas encuentren ganadores más rápido.</p>
+          </div>
+          <div class="pillar">
+            <span class="pillar__num">03</span>
+            <h3>Velocidad con IA + criterio senior</h3>
+            <p>Integro IA generativa (video, b-roll, voz, subtítulos) con 15 años de montaje comercial para escalar producción sin perder calidad.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= DARK CONTRAST FOOTER (Exact vaca.design signature) ================= -->
+  <footer id="contacto" class="footer">
+    <div class="container">
+      <div class="footer__top">
+        <p class="footer__lead">¿Quieres escalar tus Video Ads o buscas refuerzo para tu equipo?</p>
+        <a href="mailto:visualvalencia@gmail.com" class="footer__email">visualvalencia<span>@gmail.com</span></a>
+
+        <div class="footer__ctas">
+          <a
+            href="https://wa.me/573057635072?text=Hola%20Camilo%2C%20vi%20tu%20portafolio%20y%20me%20gustar%C3%ADa%20hablar%20contigo."
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn--light"
+          >
+            Escribir por WhatsApp ↗
+          </a>
+          <button type="button" class="btn btn--outline-light" id="copyEmailBtn">Copiar correo</button>
+          <a href="../assets/Camilo_Valencia_CV.pdf" download class="btn btn--outline-light">Descargar CV ↓</a>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <div class="footer__nav">
+          <a href="#inicio">Inicio</a>
+          <a href="#trabajo">Mi trabajo</a>
+          <a href="#experiencia">Mi experiencia</a>
+          <a href="https://www.linkedin.com/in/visualvalencia" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a href="https://be.net/visualvalencia" target="_blank" rel="noopener noreferrer">Behance</a>
+        </div>
+        <p class="footer__copy">Camilo Valencia · Bogotá, Colombia · Remoto Global</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Video Modal -->
+  <div class="modal" id="videoModal" role="dialog" aria-modal="true" aria-hidden="true">
+    <div class="modal__bg" id="modalBg"></div>
+    <div class="modal__box" id="modalBox">
+      <div class="modal__head">
+        <div>
+          <span class="modal__tag" id="modalTag"></span>
+          <h3 id="modalTitle"></h3>
+        </div>
+        <button type="button" class="modal__close" id="modalClose">Cerrar ✕</button>
+      </div>
+      <div class="modal__stage" id="modalStage">
+        <div class="modal__player" id="modalPlayer"></div>
+      </div>
+      <div class="modal__foot">
+        <p id="modalDesc"></p>
+        <a id="modalDrive" href="#" target="_blank" rel="noopener noreferrer">Abrir en Drive ↗</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

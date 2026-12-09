@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Camilo Valencia — Performance Video Ads 9:16 &amp; Hooks (Versión V3 · UX Conversión)</title>
+  <meta name="description" content="Portafolio UX enfocado en Video Ads verticales 9:16, hooks en 3 segundos, pruebas A/B e IA generativa. 2.6% CTR promedio · Ex-Energía Nutritiva · Ex-Platzi." />
+  <meta name="theme-color" content="#FFFFFF" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230B0B0D'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23FFFFFF' font-family='sans-serif' font-weight='700' font-size='26'%3ECV%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- ================= STICKY CONVERSION NAV ================= -->
+  <header class="nav">
+    <div class="wrap nav__inner">
+      <a href="#top" class="brand">
+        <span class="brand__dot" aria-hidden="true"></span>
+        <span>Camilo Valencia</span>
+      </a>
+
+      <nav class="nav__links" aria-label="Navegación">
+        <a href="#reels">Reels 9:16</a>
+        <a href="#caso-ab">Test A/B</a>
+        <a href="#trayectoria">Experiencia</a>
+        <a href="#contacto">Cotizar / Contratar</a>
+      </nav>
+
+      <div class="nav__right">
+        <button type="button" class="theme-btn" id="themeToggle" aria-label="Cambiar entre modo claro y oscuro" title="Probar modo claro / oscuro">
+          <span id="themeIcon">🌙</span>
+          <span class="theme-btn__txt" id="themeLabel">Oscuro</span>
+        </button>
+        <a href="#contacto" class="btn btn--primary btn--sm">Hablemos</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- ================= HERO: 3-SECOND RULE + LIVE 9:16 PHONE MOCKUP ================= -->
+    <section class="hero">
+      <div class="wrap hero__grid">
+        <div class="hero__copy">
+          <div class="eyebrow">
+            <span class="live-dot" aria-hidden="true"></span>
+            Disponible · Remoto LATAM, USA &amp; España
+          </div>
+
+          <h1>Video Ads verticales que frenan el scroll en 3 segundos y convierten.</h1>
+
+          <p class="hero__sub">
+            Especialista en edición <strong>9:16</strong>, ganchos de retención, variaciones <strong>A/B</strong> y producción acelerada con <strong>IA</strong> para infoproductos, startups y marcas en crecimiento.
+          </p>
+
+          <div class="proof-pills">
+            <div class="proof-pill">
+              <strong>2.6% CTR</strong>
+              <span>Promedio Paid Media</span>
+            </div>
+            <div class="proof-pill">
+              <strong>María Montemayor</strong>
+              <span>Video Ads &amp; Lanzamientos</span>
+            </div>
+            <div class="proof-pill">
+              <strong>Ex-Platzi</strong>
+              <span>+100 cursos · 15+ años</span>
+            </div>
+          </div>
+
+          <div class="hero__ctas">
+            <a href="#reels" class="btn btn--primary">Ver 7 Reels &amp; Ads ↓</a>
+            <a
+              href="https://wa.me/573057635072?text=Hola%20Camilo%2C%20vi%20tu%20portafolio%20de%20Video%20Ads%209%3A16%20y%20quiero%20hablar%20contigo."
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn--outline"
+            >
+              WhatsApp directo ↗
+            </a>
+            <a href="../assets/Camilo_Valencia_CV.pdf" download class="btn btn--link">CV PDF ↓</a>
+          </div>
+        </div>
+
+        <!-- Live Interactive 9:16 Smartphone Preview (Native Context UX) -->
+        <div class="hero__phone-col">
+          <div class="phone-frame" aria-label="Vista previa en vivo de anuncio vertical 9:16">
+            <div class="phone-frame__island" aria-hidden="true"></div>
+            <div class="phone-frame__screen">
+              <video
+                id="heroPhoneVideo"
+                autoplay
+                muted
+                loop
+                playsinline
+                preload="metadata"
+                poster="../assets/thumbs/ad01_ctr26.jpg"
+              >
+                <source src="../assets/hook-preview-9x16.mp4" type="video/mp4" />
+              </video>
+
+              <div class="phone-ui">
+                <div class="phone-ui__top">
+                  <span class="phone-chip">PAID AD · 2.6% CTR</span>
+                  <span class="phone-chip phone-chip--ghost">9:16</span>
+                </div>
+
+                <div class="phone-ui__bottom">
+                  <p class="phone-ui__caption">Direct Response · Hook POV (0–3s)</p>
+                  <button type="button" class="phone-unmute" id="phonePlayFull">
+                    <span>🔊 Ver completo con sonido</span>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <button type="button" class="reel-inline-link" id="openShowreelBtn">
+            ▶ Ver también Showreel completo (16:9 · 60s)
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CREDIBILITY STRIP ================= -->
+    <section class="logos" aria-label="Experiencia y marcas">
+      <div class="wrap logos__inner">
+        <span class="logos__label">Trayectoria comprobada</span>
+        <div class="logos__list">
+          <span>Energía Nutritiva · María Montemayor</span>
+          <span>Platzi (YC W15)</span>
+          <span>Grupo ZEA</span>
+          <span>Canal Teleamiga</span>
+          <span>Univ. Los Libertadores</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 9:16 NATIVE REELS FEED (Swipeable on Mobile, 4-col on Desktop) ================= -->
+    <section id="reels" class="section">
+      <div class="wrap">
+        <div class="sec-head">
+          <div>
+            <span class="kicker">Portafolio 9:16 en su formato nativo</span>
+            <h2>Anuncios y contenido vertical</h2>
+            <p class="sec-sub">Toca cualquier teléfono para reproducir en pantalla completa con audio. En celular, desliza de lado como en Reels.</p>
+          </div>
+
+          <div class="filter-bar" role="tablist" aria-label="Filtrar videos por categoría">
+            <button type="button" class="f-btn is-active" data-filter="all" role="tab" aria-selected="true">Todos (7)</button>
+            <button type="button" class="f-btn" data-filter="paid" role="tab" aria-selected="false">Paid Ads (3)</button>
+            <button type="button" class="f-btn" data-filter="organic" role="tab" aria-selected="false">Short-Form (2)</button>
+            <button type="button" class="f-btn" data-filter="ai" role="tab" aria-selected="false">Ads con IA (2)</button>
+          </div>
+        </div>
+
+        <p class="swipe-hint" aria-hidden="true">← Desliza horizontalmente para ver los 7 videos →</p>
+        <div class="reels-feed" id="reelsFeed"></div>
+      </div>
+    </section>
+
+    <!-- ================= CRO CASE STUDY: HOOK A vs HOOK B ================= -->
+    <section id="caso-ab" class="section section--alt">
+      <div class="wrap">
+        <div class="sec-head">
+          <div>
+            <span class="kicker">Caso real de Performance · Test A/B</span>
+            <h2>No edito "videos bonitos": pruebo ganchos que venden</h2>
+            <p class="sec-sub">Ejemplo real de iteración creativa para campañas de infoproducto (María Montemayor): dos aperturas distintas en los primeros 3 segundos para descubrir qué ángulo baja el costo por registro.</p>
+          </div>
+        </div>
+
+        <div class="ab-grid">
+          <article class="ab-card">
+            <div class="ab-card__thumb">
+              <img src="../assets/thumbs/ad01_ctr26.jpg" alt="Variante A Direct Response 2.6% CTR" loading="lazy" />
+              <span class="ab-badge">Variante A · 2.6% CTR</span>
+              <button type="button" class="ab-play" data-play-id="ad-01" aria-label="Ver Variante A">▶ Ver Variante A</button>
+            </div>
+            <div class="ab-card__info">
+              <h3>Hook POV Split-Screen</h3>
+              <ul>
+                <li><strong>Objetivo:</strong> Clics calificados a registro de lanzamiento.</li>
+                <li><strong>Gancho 0–3s:</strong> Pantalla dividida + dolor directo en texto superior legible sin audio.</li>
+                <li><strong>Edición:</strong> Cortes rápidos cada 2–3s y cierre con llamado a la acción claro.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="ab-card">
+            <div class="ab-card__thumb">
+              <img src="../assets/thumbs/ad02_hookb.jpg" alt="Variante B Hook Pregunta de Audiencia" loading="lazy" />
+              <span class="ab-badge">Variante B · Test Hook</span>
+              <button type="button" class="ab-play" data-play-id="ad-02" aria-label="Ver Variante B">▶ Ver Variante B</button>
+            </div>
+            <div class="ab-card__info">
+              <h3>Hook Nativo · Caja de Pregunta</h3>
+              <ul>
+                <li><strong>Objetivo:</strong> Reducir fatiga publicitaria pareciendo contenido orgánico en el feed.</li>
+                <li><strong>Gancho 0–3s:</strong> Sticker nativo de objeción real ("Me choca vender") + subtítulo dinámico.</li>
+                <li><strong>Edición:</strong> Ritmo conversacional, énfasis visual en palabras clave y transición fluida a oferta.</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= PROCESS + EXPERIENCE + PHOTO ================= -->
+    <section id="trayectoria" class="section">
+      <div class="wrap">
+        <div class="process-strip">
+          <div class="step">
+            <span class="step__num">01</span>
+            <h3>Recibo tu bruto o brief</h3>
+            <p>Me envías grabaciones crudas, clases, webinars o guiones (o los generamos con IA).</p>
+          </div>
+          <div class="step">
+            <span class="step__num">02</span>
+            <h3>Diseño 3–5 hooks A/B</h3>
+            <p>Edito variantes de los primeros 3 segundos, ritmo, subtítulos y sound design para pauta.</p>
+          </div>
+          <div class="step">
+            <span class="step__num">03</span>
+            <h3>Entrega lista para escalar</h3>
+            <p>Recibes versiones 9:16 listas para Meta Ads, TikTok, Reels y Shorts en ciclos ágiles.</p>
+          </div>
+        </div>
+
+        <div class="bio-card">
+          <div class="bio-card__photo">
+            <img src="../assets/camilo-portrait.jpg" alt="Camilo Valencia" loading="lazy" />
+          </div>
+
+          <div class="bio-card__body">
+            <span class="kicker">Quién está detrás de las ediciones</span>
+            <h2>Camilo Valencia · Senior Performance Video Editor</h2>
+            <p class="bio-card__lead">
+              15+ años en producción audiovisual combinando narrativa comercial, métricas de Paid Media e Inteligencia Artificial generativa (Runway, Kling, Veo 3, ElevenLabs, Submagic).
+            </p>
+
+            <div class="mini-timeline">
+              <div><strong>2023–2026</strong> · Energía Nutritiva (María Montemayor) — Video Ads <strong>2.6% CTR</strong></div>
+              <div><strong>2022–2023</strong> · Grupo ZEA — Trailers comerciales &amp; Direct Response</div>
+              <div><strong>2016–2021</strong> · Platzi (YC W15) — Productor / Editor (+100 cursos online)</div>
+              <div><strong>2011–2015</strong> · Canal Teleamiga &amp; Univ. Los Libertadores — YouTube &amp; E-Learning</div>
+            </div>
+
+            <div class="bio-card__links">
+              <a href="../assets/Camilo_Valencia_CV.pdf" download class="btn btn--primary btn--sm">Descargar CV (PDF) ↓</a>
+              <a href="https://www.linkedin.com/in/visualvalencia" target="_blank" rel="noopener noreferrer" class="btn btn--outline btn--sm">LinkedIn ↗</a>
+              <a href="https://be.net/visualvalencia" target="_blank" rel="noopener noreferrer" class="btn btn--outline btn--sm">Behance ↗</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= FRICTIONLESS CRO INTAKE TO WHATSAPP ================= -->
+    <section id="contacto" class="section section--cta">
+      <div class="wrap cta-box">
+        <span class="kicker">Sin formularios largos · Respuesta rápida</span>
+        <h2>¿Qué necesitas producir?</h2>
+        <p class="cta-box__sub">Elige tu objetivo y abre el chat de WhatsApp con el mensaje listo — o copia mi correo en 1 clic.</p>
+
+        <div class="intent-grid" id="intentGrid" role="radiogroup" aria-label="Tipo de proyecto">
+          <button type="button" class="intent is-active" data-msg="Hola Camilo, vi tu portafolio y busco apoyo con Video Ads / Paid Media (hooks y Test A/B).">
+            Video Ads / Paid Media
+          </button>
+          <button type="button" class="intent" data-msg="Hola Camilo, vi tu portafolio y necesito contenido vertical orgánico (Reels / TikTok / Shorts).">
+            Contenido Vertical Orgánico
+          </button>
+          <button type="button" class="intent" data-msg="Hola Camilo, vi tu portafolio y quiero explorar Video Ads con Inteligencia Artificial.">
+            Creativos &amp; Ads con IA
+          </button>
+          <button type="button" class="intent" data-msg="Hola Camilo, vi tu portafolio y tenemos una oportunidad para un rol remoto en nuestro equipo.">
+            Rol remoto en equipo
+          </button>
+        </div>
+
+        <div class="cta-box__actions">
+          <a id="waSmartBtn" href="https://wa.me/573057635072?text=Hola%20Camilo%2C%20vi%20tu%20portafolio%20y%20busco%20apoyo%20con%20Video%20Ads%20%2F%20Paid%20Media%20(hooks%20y%20Test%20A%2FB)." target="_blank" rel="noopener noreferrer" class="btn btn--primary btn--lg">
+            Hablar por WhatsApp ahora ↗
+          </a>
+          <button type="button" class="btn btn--outline btn--lg" id="copyEmailBtn">
+            Copiar visualvalencia@gmail.com
+          </button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap foot__inner">
+      <span>Camilo Valencia · Performance Video Ads &amp; Short-Form · Bogotá (Remoto Global)</span>
+      <div class="foot__links">
+        <a href="mailto:visualvalencia@gmail.com">visualvalencia@gmail.com</a>
+        <a href="https://www.linkedin.com/in/visualvalencia" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://drive.google.com/drive/folders/1DfHJcm6xiOnuvjHr-sg83CgrDENxqgx8?usp=sharing" target="_blank" rel="noopener noreferrer">Drive</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Full-Screen Lightbox Player -->
+  <div class="modal" id="videoModal" role="dialog" aria-modal="true" aria-hidden="true">
+    <div class="modal__bg" id="modalBg"></div>
+    <div class="modal__box" id="modalBox">
+      <div class="modal__head">
+        <div>
+          <span class="modal__tag" id="modalTag"></span>
+          <h3 id="modalTitle"></h3>
+        </div>
+        <button type="button" class="modal__close" id="modalClose">Cerrar ✕</button>
+      </div>
+      <div class="modal__stage">
+        <div class="modal__player" id="modalPlayer"></div>
+      </div>
+      <div class="modal__foot">
+        <p id="modalDesc"></p>
+        <a id="modalDrive" href="#" target="_blank" rel="noopener noreferrer">Abrir en Drive ↗</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
