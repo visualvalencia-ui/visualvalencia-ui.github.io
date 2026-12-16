@@ -3,6 +3,28 @@
 
   const REELS = [
     {
+      id: 'ai-03',
+      category: 'ai',
+      title: 'Animación 3D IA · Nutrición',
+      metric: 'IA Storytelling',
+      hookNote: 'Personajes 3D + lip-sync (0–3s)',
+      ratio: '9:16',
+      thumb: '../assets/thumbs/ai03_3d_nutrition.jpg',
+      driveId: '17qiywooiJqYNCsMuyZ2sBTWkybVB1lFG',
+      desc: 'Anuncio vertical con personajes 3D generados con IA, lip-sync y narrativa de respuesta directa para detener el scroll en 3 segundos.'
+    },
+    {
+      id: 'ai-04',
+      category: 'ai',
+      title: 'VSL Salud IA · Tiroides',
+      metric: 'Direct Response IA',
+      hookNote: 'Storytelling médico visual',
+      ratio: '9:16',
+      thumb: '../assets/thumbs/ai04_thyroid_vsl.jpg',
+      driveId: '1hJ4KUQ99OMBT19NSrh4reRqQ4Acm3yUe',
+      desc: 'Micro-VSL de salud producido con IA generativa para explicar síntomas complejos de forma visual, empática y orientada a conversión.'
+    },
+    {
       id: 'ad-01',
       category: 'paid',
       title: 'Direct Response · Ad A',
@@ -12,6 +34,28 @@
       thumb: '../assets/thumbs/ad01_ctr26.jpg',
       driveId: '1EQXWrW9kNY6tHh8uBmkXWmuh8S0Affd8',
       desc: 'Anuncio de respuesta directa para infoproducto (María Montemayor) con hook visual en 3 segundos y CTA directo a registro.'
+    },
+    {
+      id: 'ai-05',
+      category: 'ai',
+      title: 'Hook Dramático IA · Negocios',
+      metric: 'Thumbstop IA',
+      hookNote: 'Apertura cinematográfica IA',
+      ratio: '9:16',
+      thumb: '../assets/thumbs/ai05_hook_business.jpg',
+      driveId: '1IPYlwXvq1nf0H4AKXg5AQFWi1wee3eur',
+      desc: 'Anuncio B2B/negocios con gancho cinematográfico generado con IA para romper el patrón visual del feed y llevar al CTA.'
+    },
+    {
+      id: 'ai-06',
+      category: 'ai',
+      title: 'Avatar & Compuesto IA · Ads',
+      metric: 'Escala IA',
+      hookNote: 'Avatar + escenarios generativos',
+      ratio: '9:16',
+      thumb: '../assets/thumbs/ai06_avatar_business.jpg',
+      driveId: '1G5GcU3wEOlxcoM3nubTZ_0un3rV92ZqR',
+      desc: 'Composición híbrida con avatar y escenarios IA para producir variantes de anuncios de negocios sin depender de rodajes físicos.'
     },
     {
       id: 'ad-02',
@@ -47,17 +91,6 @@
       desc: 'Edición vertical para creador tech con apoyo gráfico dinámico, micro-cortes y lectura veloz en feed.'
     },
     {
-      id: 'ad-05',
-      category: 'organic',
-      title: 'Pacing Viral · Reels',
-      metric: 'Watch-Time',
-      hookNote: 'Ritmo ágil & sound design',
-      ratio: '9:16',
-      thumb: '../assets/thumbs/ad05_viral.jpg',
-      driveId: '1EGef-Qh4uXJ_zcerGhhjy3mFa-FD7YSX',
-      desc: 'Montaje vertical de alto dinamismo diseñado para sostener retención hasta el final en TikTok, Reels y Shorts.'
-    },
-    {
       id: 'ai-01',
       category: 'ai',
       title: 'Comercial IA · Etérea',
@@ -67,17 +100,6 @@
       thumb: '../assets/thumbs/ai01_eterea.jpg',
       driveId: '1Uuk5skJmE6qpPf_vGxVXgsMjLzuoLMej',
       desc: 'Comercial vertical producido con flujos de IA generativa y dirección de arte comercial sin costos de rodaje tradicional.'
-    },
-    {
-      id: 'ai-02',
-      category: 'ai',
-      title: 'Testimonial IA · Demo',
-      metric: 'Escala IA',
-      hookNote: 'Variaciones rápidas sin rodar',
-      ratio: '9:16',
-      thumb: '../assets/thumbs/ai02_testim.jpg',
-      driveId: '1Or_iAw5ply68C_cA9KAE2SwM7iSvxDd0',
-      desc: 'Demostración de creatividad asistida por IA para multiplicar variantes de prueba en campañas digitales.'
     }
   ];
 

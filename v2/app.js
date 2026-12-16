@@ -3,6 +3,24 @@
 
   const WORK = [
     {
+      category: 'ai',
+      title: 'Animación 3D IA · Nutrición',
+      pill: 'IA Storytelling · 9:16',
+      ratio: '9:16',
+      thumb: '../assets/thumbs/ai03_3d_nutrition.jpg',
+      driveId: '17qiywooiJqYNCsMuyZ2sBTWkybVB1lFG',
+      desc: 'Anuncio vertical con personajes 3D generados con IA, lip-sync y narrativa de respuesta directa para detener el scroll en 3 segundos.'
+    },
+    {
+      category: 'ai',
+      title: 'VSL Salud IA · Tiroides',
+      pill: 'Direct Response IA · 9:16',
+      ratio: '9:16',
+      thumb: '../assets/thumbs/ai04_thyroid_vsl.jpg',
+      driveId: '1hJ4KUQ99OMBT19NSrh4reRqQ4Acm3yUe',
+      desc: 'Micro-VSL de salud producido con IA generativa para explicar síntomas complejos de forma visual y orientada a conversión.'
+    },
+    {
       category: 'ads',
       title: 'Direct Response · Ad A',
       pill: '2.6% CTR · 9:16',
@@ -10,6 +28,24 @@
       thumb: '../assets/thumbs/ad01_ctr26.jpg',
       driveId: '1EQXWrW9kNY6tHh8uBmkXWmuh8S0Affd8',
       desc: 'Anuncio de respuesta directa para infoproducto con hook POV en los primeros 3 segundos, ritmo ágil y cierre orientado a clics.'
+    },
+    {
+      category: 'ai',
+      title: 'Hook Dramático IA · Negocios',
+      pill: 'Thumbstop IA · 9:16',
+      ratio: '9:16',
+      thumb: '../assets/thumbs/ai05_hook_business.jpg',
+      driveId: '1IPYlwXvq1nf0H4AKXg5AQFWi1wee3eur',
+      desc: 'Anuncio B2B/negocios con gancho cinematográfico generado con IA para romper el patrón visual del feed.'
+    },
+    {
+      category: 'ai',
+      title: 'Avatar & Compuesto IA · Ads',
+      pill: 'Escala IA · 9:16',
+      ratio: '9:16',
+      thumb: '../assets/thumbs/ai06_avatar_business.jpg',
+      driveId: '1G5GcU3wEOlxcoM3nubTZ_0un3rV92ZqR',
+      desc: 'Composición híbrida con avatar y escenarios IA para producir variantes de anuncios de negocios sin rodaje físico.'
     },
     {
       category: 'ads',
@@ -39,15 +75,6 @@
       desc: 'Edición vertical para marca personal con motion graphics, cortes de retención y subtítulos de lectura inmediata.'
     },
     {
-      category: 'ads',
-      title: 'Pacing Viral & Subtítulos',
-      pill: 'Watch-Time · 9:16',
-      ratio: '9:16',
-      thumb: '../assets/thumbs/ad05_viral.jpg',
-      driveId: '1EGef-Qh4uXJ_zcerGhhjy3mFa-FD7YSX',
-      desc: 'Montaje dinámico para Reels, TikTok y Shorts enfocado en sostener watch-time de principio a fin.'
-    },
-    {
       category: 'ai',
       title: 'Comercial IA · Etérea',
       pill: 'IA Generativa · 9:16',
@@ -55,15 +82,6 @@
       thumb: '../assets/thumbs/ai01_eterea.jpg',
       driveId: '1Uuk5skJmE6qpPf_vGxVXgsMjLzuoLMej',
       desc: 'Pieza publicitaria producida con flujos de video generativo (Runway, Kling, Veo) y dirección de arte comercial.'
-    },
-    {
-      category: 'ai',
-      title: 'Testimonial IA · Demo',
-      pill: 'Escala IA · 9:16',
-      ratio: '9:16',
-      thumb: '../assets/thumbs/ai02_testim.jpg',
-      driveId: '1Or_iAw5ply68C_cA9KAE2SwM7iSvxDd0',
-      desc: 'Demostración de producción rápida asistida por IA para escalar variaciones publicitarias sin rodaje tradicional.'
     }
   ];
 
