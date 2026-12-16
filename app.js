@@ -8,6 +8,26 @@
   /* ---------- Portfolio Catalog (100% Real Drive Assets) ---------- */
   const VERTICAL_ADS = [
     {
+      id: 'ai-03',
+      category: 'ai',
+      title: 'Animación 3D IA · Nutrición',
+      badge: 'IA Storytelling',
+      ratio: '9:16',
+      thumb: 'assets/thumbs/ai03_3d_nutrition.jpg',
+      driveId: '17qiywooiJqYNCsMuyZ2sBTWkybVB1lFG',
+      desc: 'Anuncio vertical con personajes 3D generados con IA, lip-sync y narrativa de respuesta directa para detener el scroll en los primeros 3 segundos.'
+    },
+    {
+      id: 'ai-04',
+      category: 'ai',
+      title: 'VSL Salud IA · Tiroides',
+      badge: 'Direct Response IA',
+      ratio: '9:16',
+      thumb: 'assets/thumbs/ai04_thyroid_vsl.jpg',
+      driveId: '1hJ4KUQ99OMBT19NSrh4reRqQ4Acm3yUe',
+      desc: 'Micro-VSL de salud producido con IA generativa para explicar síntomas complejos de forma visual, empática y orientada a conversión.'
+    },
+    {
       id: 'ad-01',
       category: 'ads',
       title: 'Direct Response · Ad A',
@@ -16,6 +36,26 @@
       thumb: 'assets/thumbs/ad01_ctr26.jpg',
       driveId: '1EQXWrW9kNY6tHh8uBmkXWmuh8S0Affd8',
       desc: 'Anuncio de respuesta directa para infoproducto con gancho visual en los primeros 3 segundos, subtítulos de lectura ágil y CTA orientado a conversión.'
+    },
+    {
+      id: 'ai-05',
+      category: 'ai',
+      title: 'Hook Dramático IA · Negocios',
+      badge: 'Thumbstop IA',
+      ratio: '9:16',
+      thumb: 'assets/thumbs/ai05_hook_business.jpg',
+      driveId: '1IPYlwXvq1nf0H4AKXg5AQFWi1wee3eur',
+      desc: 'Anuncio B2B/negocios con gancho cinematográfico generado con IA para romper el patrón visual del feed y llevar al llamado a la acción.'
+    },
+    {
+      id: 'ai-06',
+      category: 'ai',
+      title: 'Avatar & Compuesto IA · Ads',
+      badge: 'Escala IA',
+      ratio: '9:16',
+      thumb: 'assets/thumbs/ai06_avatar_business.jpg',
+      driveId: '1G5GcU3wEOlxcoM3nubTZ_0un3rV92ZqR',
+      desc: 'Composición híbrida con avatar y escenarios IA para producir variantes de anuncios de negocios sin depender de rodajes físicos.'
     },
     {
       id: 'ad-02',
@@ -48,16 +88,6 @@
       desc: 'Edición vertical para marca personal con cortes dinámicos, b-roll contextual y jerarquía tipográfica para maximizar retención en Reels y Shorts.'
     },
     {
-      id: 'ad-05',
-      category: 'ads',
-      title: 'Pacing Viral & Subtítulos',
-      badge: 'Watch-Time',
-      ratio: '9:16',
-      thumb: 'assets/thumbs/ad05_viral.jpg',
-      driveId: '1EGef-Qh4uXJ_zcerGhhjy3mFa-FD7YSX',
-      desc: 'Montaje vertical de alto ritmo con diseño sonoro, micro-cortes y subtítulos enfocados en sostener la atención hasta el cierre.'
-    },
-    {
       id: 'ai-01',
       category: 'ai',
       title: 'Comercial IA · Etérea',
@@ -66,16 +96,6 @@
       thumb: 'assets/thumbs/ai01_eterea.jpg',
       driveId: '1Uuk5skJmE6qpPf_vGxVXgsMjLzuoLMej',
       desc: 'Pieza publicitaria producida con flujos de video generativo (Runway, Kling, Veo) y dirección de arte comercial orientada a campañas digitales.'
-    },
-    {
-      id: 'ai-02',
-      category: 'ai',
-      title: 'Testimonial IA · Demo',
-      badge: 'Escala IA',
-      ratio: '9:16',
-      thumb: 'assets/thumbs/ai02_testim.jpg',
-      driveId: '1Or_iAw5ply68C_cA9KAE2SwM7iSvxDd0',
-      desc: 'Demostración de producción ágil asistida por IA audiovisual para multiplicar variantes creativas sin depender de rodajes tradicionales.'
     }
   ];
 
