@@ -263,8 +263,8 @@
 
   if (fxCanvas && !reduceMotion) {
     const ctx = fxCanvas.getContext('2d');
-    const STEP = 32;
-    const RADIUS = 235;
+    const STEP = 26;
+    const RADIUS = 310;
     let cw = 0;
     let ch = 0;
     let dpr = Math.min(window.devicePixelRatio || 1, 2);
@@ -314,8 +314,8 @@
       let anyEnergy = false;
 
       for (let i = trail.length - 1; i >= 0; i--) {
-        trail[i].life -= 0.03;
-        trail[i].r += 2.6;
+        trail[i].life -= 0.025;
+        trail[i].r += 3.2;
         if (trail[i].life <= 0) trail.splice(i, 1);
       }
 
@@ -331,9 +331,9 @@
           if (dist < RADIUS) {
             const norm = dist / RADIUS;
             const ring = Math.sin(norm * Math.PI);
-            const core = (1 - norm) * 0.48;
-            target = Math.max(target, Math.min(1, ring * 0.96 + core));
-            targetAngle = Math.atan2(dy, dx) * 0.24 * (1 - norm);
+            const core = (1 - norm) * 0.45;
+            target = Math.max(target, Math.min(1, ring * 0.95 + core));
+            targetAngle = Math.atan2(dy, dx) * 0.22 * (1 - norm);
           }
         }
 
@@ -341,8 +341,8 @@
           const tr = trail[t];
           const dist = Math.hypot(cell.x - tr.x, cell.y - tr.y);
           const band = Math.abs(dist - tr.r);
-          if (band < 74) {
-            const wave = (1 - band / 74) * tr.life * 0.88;
+          if (band < 95) {
+            const wave = (1 - band / 95) * tr.life * 0.85;
             if (wave > target) target = wave;
           }
         }
@@ -354,9 +354,9 @@
         if (cell.energy > 0) anyEnergy = true;
 
         const e = cell.energy;
-        const barW = 2.8 + e * 5.2;
-        const barH = 6.8 + e * 19.2;
-        const alpha = 0.085 + e * 0.44;
+        const barW = 2.0 + e * 4.4;
+        const barH = 4.6 + e * 15.4;
+        const alpha = 0.065 + e * 0.34;
 
         if (e > 0.14) {
           const mix = Math.min(1, (e - 0.14) * 1.35);
