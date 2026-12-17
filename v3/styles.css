@@ -3,27 +3,11 @@
    Native 9:16 Phone Frames · Mobile Swipe Feed · A/B Hook Case Study · Light/Dark
    ========================================================================== */
 
-:root {
-  --bg: #FFFFFF;
-  --surface: #F6F6F4;
-  --card: #FFFFFF;
-  --ink: #0B0B0D;
-  --ink-soft: #3D3D44;
-  --mute: #6E6E77;
-  --line: rgba(11, 11, 13, 0.11);
-  --line-strong: rgba(11, 11, 13, 0.28);
-  --btn-bg: #0B0B0D;
-  --btn-fg: #FFFFFF;
-  --bezel: #121215;
-  --live: #16A34A;
-  --shadow: 0 24px 60px rgba(11, 11, 13, 0.12);
-  --ease: cubic-bezier(0.16, 1, 0.3, 1);
-}
-
+:root,
 html[data-theme="dark"] {
   --bg: #0A0A0C;
-  --surface: #131317;
-  --card: #16161B;
+  --surface: rgba(19, 19, 24, 0.78);
+  --card: rgba(22, 22, 28, 0.86);
   --ink: #F9F9FA;
   --ink-soft: #C7C7D0;
   --mute: #8D8D99;
@@ -34,6 +18,23 @@ html[data-theme="dark"] {
   --bezel: #222229;
   --live: #3BE07A;
   --shadow: 0 28px 70px rgba(0, 0, 0, 0.55);
+  --ease: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.page-fx {
+  position: fixed;
+  inset: 0;
+  width: 100vw;
+  height: 100vh;
+  pointer-events: none;
+  z-index: 0;
+  display: block;
+}
+
+main,
+.foot {
+  position: relative;
+  z-index: 1;
 }
 
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
@@ -374,7 +375,9 @@ img { display: block; max-width: 100%; }
 .logos {
   border-top: 1px solid var(--line);
   border-bottom: 1px solid var(--line);
-  background: var(--surface);
+  background: rgba(19, 19, 24, 0.65);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
   padding: 20px 0;
 }
 
@@ -406,7 +409,13 @@ img { display: block; max-width: 100%; }
 
 /* ================= SECTIONS ================= */
 .section { padding: clamp(56px, 7vw, 96px) 0; }
-.section--alt { background: var(--surface); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.section--alt {
+  background: rgba(16, 16, 21, 0.62);
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
 
 .kicker {
   display: inline-block;

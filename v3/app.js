@@ -112,18 +112,20 @@
     desc: 'Compilación de 60 segundos con dirección audiovisual, campañas digitales, comerciales y postproducción.'
   };
 
-  // Theme Switcher (Light default per user preference, instant Dark toggle per UX video research)
+  // Dark-only mode (guard optional theme button if absent)
   const htmlEl = document.documentElement;
+  htmlEl.setAttribute('data-theme', 'dark');
   const themeBtn = document.getElementById('themeToggle');
-  const themeIcon = document.getElementById('themeIcon');
-  const themeLabel = document.getElementById('themeLabel');
-
-  themeBtn.addEventListener('click', () => {
-    const isDark = htmlEl.getAttribute('data-theme') === 'dark';
-    htmlEl.setAttribute('data-theme', isDark ? 'light' : 'dark');
-    themeIcon.textContent = isDark ? '🌙' : '☀️';
-    themeLabel.textContent = isDark ? 'Oscuro' : 'Claro';
-  });
+  if (themeBtn) {
+    const themeIcon = document.getElementById('themeIcon');
+    const themeLabel = document.getElementById('themeLabel');
+    themeBtn.addEventListener('click', () => {
+      const isDark = htmlEl.getAttribute('data-theme') === 'dark';
+      htmlEl.setAttribute('data-theme', isDark ? 'light' : 'dark');
+      if (themeIcon) themeIcon.textContent = isDark ? '🌙' : '☀️';
+      if (themeLabel) themeLabel.textContent = isDark ? 'Oscuro' : 'Claro';
+    });
+  }
 
   // Render 9:16 Reels Feed
   const feed = document.getElementById('reelsFeed');
@@ -255,15 +257,14 @@
     }, 2200);
   });
 
-  // Interactive Hero 9:16 Kinetic Waveform / Sprite Ripple (Hero section only)
-  const heroSec = document.getElementById('heroSection');
+  // Full-Page Interactive 9:16 Kinetic Sprite Ripple (Dark-Mode Only)
   const fxCanvas = document.getElementById('heroFx');
   const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-  if (heroSec && fxCanvas && !reduceMotion) {
+  if (fxCanvas && !reduceMotion) {
     const ctx = fxCanvas.getContext('2d');
-    const STEP = 26;
-    const RADIUS = 185;
+    const STEP = 32;
+    const RADIUS = 235;
     let cw = 0;
     let ch = 0;
     let dpr = Math.min(window.devicePixelRatio || 1, 2);
@@ -273,9 +274,8 @@
     let rafId = null;
 
     function buildGrid() {
-      const rect = heroSec.getBoundingClientRect();
-      cw = Math.max(1, Math.floor(rect.width));
-      ch = Math.max(1, Math.floor(rect.height));
+      cw = Math.max(1, window.innerWidth);
+      ch = Math.max(1, window.innerHeight);
       dpr = Math.min(window.devicePixelRatio || 1, 2);
       fxCanvas.width = cw * dpr;
       fxCanvas.height = ch * dpr;
@@ -303,23 +303,19 @@
       ctx.save();
       ctx.translate(x, y);
       if (angle) ctx.rotate(angle);
-      const x0 = -w * 0.5;
-      const y0 = -h * 0.5;
       ctx.beginPath();
-      ctx.roundRect(x0, y0, w, h, rad);
+      ctx.roundRect(-w * 0.5, -h * 0.5, w, h, rad);
       ctx.fill();
       ctx.restore();
     }
 
     function drawFrame() {
       ctx.clearRect(0, 0, cw, ch);
-      const isDark = htmlEl.getAttribute('data-theme') === 'dark';
       let anyEnergy = false;
 
-      // Age trail impulses
       for (let i = trail.length - 1; i >= 0; i--) {
-        trail[i].life -= 0.032;
-        trail[i].r += 2.2;
+        trail[i].life -= 0.03;
+        trail[i].r += 2.6;
         if (trail[i].life <= 0) trail.splice(i, 1);
       }
 
@@ -333,22 +329,20 @@
           const dy = cell.y - pointer.y;
           const dist = Math.hypot(dx, dy);
           if (dist < RADIUS) {
-            // Hollow-ring wave profile: strongest ring around cursor, subtle breath in center
             const norm = dist / RADIUS;
             const ring = Math.sin(norm * Math.PI);
-            const core = (1 - norm) * 0.45;
-            target = Math.max(target, Math.min(1, ring * 0.95 + core));
-            targetAngle = Math.atan2(dy, dx) * 0.22 * (1 - norm);
+            const core = (1 - norm) * 0.48;
+            target = Math.max(target, Math.min(1, ring * 0.96 + core));
+            targetAngle = Math.atan2(dy, dx) * 0.24 * (1 - norm);
           }
         }
 
-        // Trailing wave impulses
         for (let t = 0; t < trail.length; t++) {
           const tr = trail[t];
           const dist = Math.hypot(cell.x - tr.x, cell.y - tr.y);
           const band = Math.abs(dist - tr.r);
-          if (band < 62) {
-            const wave = (1 - band / 62) * tr.life * 0.85;
+          if (band < 74) {
+            const wave = (1 - band / 74) * tr.life * 0.88;
             if (wave > target) target = wave;
           }
         }
@@ -360,28 +354,18 @@
         if (cell.energy > 0) anyEnergy = true;
 
         const e = cell.energy;
-        const barW = 2.0 + e * 4.4;
-        const barH = 4.6 + e * 15.4; // 9:16 vertical micro-bar proportions
-        const alpha = isDark ? (0.07 + e * 0.34) : (0.055 + e * 0.28);
+        const barW = 2.8 + e * 5.2;
+        const barH = 6.8 + e * 19.2;
+        const alpha = 0.085 + e * 0.44;
 
-        if (e > 0.15) {
-          // Subtle emerald-graphite shift at active wave peaks
-          const mix = Math.min(1, (e - 0.15) * 1.4);
-          if (isDark) {
-            const r = Math.round(210 - 160 * mix);
-            const g = Math.round(215 + 15 * mix);
-            const b = Math.round(225 - 95 * mix);
-            ctx.fillStyle = `rgba(${r},${g},${b},${alpha.toFixed(3)})`;
-          } else {
-            const r = Math.round(120 - 98 * mix);
-            const g = Math.round(125 + 38 * mix);
-            const b = Math.round(135 - 61 * mix);
-            ctx.fillStyle = `rgba(${r},${g},${b},${alpha.toFixed(3)})`;
-          }
+        if (e > 0.14) {
+          const mix = Math.min(1, (e - 0.14) * 1.35);
+          const r = Math.round(215 - 156 * mix);
+          const g = Math.round(220 + 14 * mix);
+          const b = Math.round(230 - 108 * mix);
+          ctx.fillStyle = `rgba(${r},${g},${b},${alpha.toFixed(3)})`;
         } else {
-          ctx.fillStyle = isDark
-            ? `rgba(255,255,255,${alpha.toFixed(3)})`
-            : `rgba(11,11,13,${alpha.toFixed(3)})`;
+          ctx.fillStyle = `rgba(255,255,255,${alpha.toFixed(3)})`;
         }
 
         drawRoundBar(cell.x, cell.y, barW, barH, barW * 0.5, cell.angle);
@@ -399,27 +383,22 @@
     }
 
     let lastTrailTime = 0;
-    heroSec.addEventListener('pointermove', (e) => {
-      const rect = heroSec.getBoundingClientRect();
-      pointer.x = e.clientX - rect.left;
-      pointer.y = e.clientY - rect.top;
+    window.addEventListener('pointermove', (e) => {
+      pointer.x = e.clientX;
+      pointer.y = e.clientY;
       pointer.active = true;
       const now = performance.now();
-      if (now - lastTrailTime > 55) {
-        trail.push({ x: pointer.x, y: pointer.y, r: 18, life: 0.72 });
+      if (now - lastTrailTime > 52) {
+        trail.push({ x: pointer.x, y: pointer.y, r: 22, life: 0.76 });
         if (trail.length > 10) trail.shift();
         lastTrailTime = now;
       }
       ensureLoop();
     }, { passive: true });
 
-    heroSec.addEventListener('pointerleave', () => {
+    document.addEventListener('pointerleave', () => {
       pointer.active = false;
       ensureLoop();
-    });
-
-    themeBtn.addEventListener('click', () => {
-      setTimeout(() => drawFrame(), 20);
     });
 
     window.addEventListener('resize', buildGrid);

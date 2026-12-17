@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="es" data-theme="light">
+<html lang="es" data-theme="dark">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -14,9 +14,10 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=5" />
+  <link rel="stylesheet" href="styles.css?v=6" />
 </head>
 <body>
+  <canvas class="page-fx" id="heroFx" aria-hidden="true"></canvas>
   <!-- ================= STICKY CONVERSION NAV ================= -->
   <header class="nav">
     <div class="wrap nav__inner">
@@ -33,10 +34,6 @@
       </nav>
 
       <div class="nav__right">
-        <button type="button" class="theme-btn" id="themeToggle" aria-label="Cambiar entre modo claro y oscuro" title="Probar modo claro / oscuro">
-          <span id="themeIcon">🌙</span>
-          <span class="theme-btn__txt" id="themeLabel">Oscuro</span>
-        </button>
         <a href="#contacto" class="btn btn--primary btn--sm">Hablemos</a>
       </div>
     </div>
@@ -45,7 +42,6 @@
   <main id="top">
     <!-- ================= HERO: 3-SECOND RULE + LIVE 9:16 PHONE MOCKUP ================= -->
     <section class="hero" id="heroSection">
-      <canvas class="hero__fx" id="heroFx" aria-hidden="true"></canvas>
       <div class="wrap hero__grid">
         <div class="hero__copy">
           <div class="eyebrow">
@@ -314,6 +310,6 @@
     </div>
   </div>
 
-  <script src="app.js?v=2"></script>
+  <script src="app.js?v=3"></script>
 </body>
 </html>
