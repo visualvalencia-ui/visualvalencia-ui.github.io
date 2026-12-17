@@ -264,7 +264,7 @@
   if (fxCanvas && !reduceMotion) {
     const ctx = fxCanvas.getContext('2d');
     const STEP = 26;
-    const RADIUS = 310;
+    const RADIUS = 235;
     let cw = 0;
     let ch = 0;
     let dpr = Math.min(window.devicePixelRatio || 1, 2);
@@ -314,8 +314,8 @@
       let anyEnergy = false;
 
       for (let i = trail.length - 1; i >= 0; i--) {
-        trail[i].life -= 0.025;
-        trail[i].r += 3.2;
+        trail[i].life -= 0.028;
+        trail[i].r += 2.5;
         if (trail[i].life <= 0) trail.splice(i, 1);
       }
 
@@ -341,8 +341,8 @@
           const tr = trail[t];
           const dist = Math.hypot(cell.x - tr.x, cell.y - tr.y);
           const band = Math.abs(dist - tr.r);
-          if (band < 95) {
-            const wave = (1 - band / 95) * tr.life * 0.85;
+          if (band < 72) {
+            const wave = (1 - band / 72) * tr.life * 0.85;
             if (wave > target) target = wave;
           }
         }
