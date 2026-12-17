@@ -95,6 +95,15 @@ img { display: block; max-width: 100%; }
   background: var(--ink);
 }
 
+.brand__logo {
+  width: 28px;
+  height: 28px;
+  border-radius: 7px;
+  object-fit: cover;
+  display: block;
+  border: 1px solid var(--line);
+}
+
 .nav__links {
   display: flex;
   gap: 26px;
