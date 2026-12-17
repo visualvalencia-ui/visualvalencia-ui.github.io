@@ -221,10 +221,13 @@
     if (heroVideo) heroVideo.play().catch(() => {});
   }
 
-  document.getElementById('phonePlayFull').addEventListener('click', () => {
-    const heroItem = REELS.find((r) => r.id === 'ai-04') || REELS[0];
-    openModal(heroItem);
-  });
+  const phonePlayFull = document.getElementById('phonePlayFull');
+  if (phonePlayFull) {
+    phonePlayFull.addEventListener('click', () => {
+      const heroItem = REELS.find((r) => r.id === 'ai-04') || REELS[0];
+      openModal(heroItem);
+    });
+  }
   document.getElementById('openShowreelBtn').addEventListener('click', () => openModal(SHOWREEL));
   document.getElementById('modalClose').addEventListener('click', closeModal);
   document.getElementById('modalBg').addEventListener('click', closeModal);
