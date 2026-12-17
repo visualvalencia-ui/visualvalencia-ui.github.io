@@ -400,11 +400,30 @@ img { display: block; max-width: 100%; }
 .logos__list {
   display: flex;
   flex-wrap: wrap;
-  gap: 10px 26px;
-  font-family: 'Space Grotesk', sans-serif;
-  font-size: 14px;
-  font-weight: 600;
-  color: var(--ink-soft);
+  align-items: center;
+  justify-content: flex-end;
+  gap: 18px 34px;
+}
+
+.brand-item {
+  height: 24px;
+  width: auto;
+  object-fit: contain;
+  opacity: 0.84;
+  transition: opacity 0.25s ease, transform 0.25s var(--ease);
+}
+
+.brand-item--tall {
+  height: 30px;
+}
+
+.brand-item--word {
+  height: 18px;
+}
+
+.brand-item:hover {
+  opacity: 1;
+  transform: translateY(-1px);
 }
 
 /* ================= SECTIONS ================= */
