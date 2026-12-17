@@ -354,9 +354,11 @@
         if (cell.energy > 0) anyEnergy = true;
 
         const e = cell.energy;
+        if (e <= 0.008) continue;
+
         const barW = 2.0 + e * 4.4;
         const barH = 4.6 + e * 15.4;
-        const alpha = 0.065 + e * 0.34;
+        const alpha = e * 0.42;
 
         if (e > 0.14) {
           const mix = Math.min(1, (e - 0.14) * 1.35);
