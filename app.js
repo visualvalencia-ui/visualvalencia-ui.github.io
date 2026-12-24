@@ -1,473 +1,412 @@
-/* ==========================================================================
-   Camilo Valencia — Interactive Portfolio Engine
-   ========================================================================== */
-
 (function () {
   'use strict';
 
-  /* ---------- Portfolio Catalog (100% Real Drive Assets) ---------- */
-  const VERTICAL_ADS = [
+  const REELS = [
     {
       id: 'ai-03',
       category: 'ai',
       title: 'Animación 3D IA · Nutrición',
-      badge: 'IA Storytelling',
+      metric: 'IA Storytelling',
+      hookNote: 'Personajes 3D + lip-sync (0–3s)',
       ratio: '9:16',
-      thumb: 'assets/thumbs/ai03_3d_nutrition.jpg',
+      thumb: '/assets/thumbs/ai03_3d_nutrition.jpg',
       driveId: '17qiywooiJqYNCsMuyZ2sBTWkybVB1lFG',
-      desc: 'Anuncio vertical con personajes 3D generados con IA, lip-sync y narrativa de respuesta directa para detener el scroll en los primeros 3 segundos.'
+      desc: 'Anuncio vertical con personajes 3D generados con IA, lip-sync y narrativa de respuesta directa para detener el scroll en 3 segundos.'
     },
     {
       id: 'ai-04',
       category: 'ai',
       title: 'VSL Salud IA · Tiroides',
-      badge: 'Direct Response IA',
+      metric: 'Direct Response IA',
+      hookNote: 'Storytelling médico visual',
       ratio: '9:16',
-      thumb: 'assets/thumbs/ai04_thyroid_vsl.jpg',
+      thumb: '/assets/thumbs/ai04_thyroid_vsl.jpg',
       driveId: '1hJ4KUQ99OMBT19NSrh4reRqQ4Acm3yUe',
       desc: 'Micro-VSL de salud producido con IA generativa para explicar síntomas complejos de forma visual, empática y orientada a conversión.'
     },
     {
       id: 'ad-01',
-      category: 'ads',
+      category: 'paid',
       title: 'Direct Response · Ad A',
-      badge: '2.6% CTR',
+      metric: '2.6% CTR',
+      hookNote: 'Hook POV Split-Screen (0–3s)',
       ratio: '9:16',
-      thumb: 'assets/thumbs/ad01_ctr26.jpg',
+      thumb: '/assets/thumbs/ad01_ctr26.jpg',
       driveId: '1EQXWrW9kNY6tHh8uBmkXWmuh8S0Affd8',
-      desc: 'Anuncio de respuesta directa para infoproducto con gancho visual en los primeros 3 segundos, subtítulos de lectura ágil y CTA orientado a conversión.'
+      desc: 'Anuncio de respuesta directa para infoproducto (María Montemayor) con hook visual en 3 segundos y CTA directo a registro.'
     },
     {
       id: 'ai-05',
       category: 'ai',
       title: 'Hook Dramático IA · Negocios',
-      badge: 'Thumbstop IA',
+      metric: 'Thumbstop IA',
+      hookNote: 'Apertura cinematográfica IA',
       ratio: '9:16',
-      thumb: 'assets/thumbs/ai05_hook_business.jpg',
+      thumb: '/assets/thumbs/ai05_hook_business.jpg',
       driveId: '1IPYlwXvq1nf0H4AKXg5AQFWi1wee3eur',
-      desc: 'Anuncio B2B/negocios con gancho cinematográfico generado con IA para romper el patrón visual del feed y llevar al llamado a la acción.'
+      desc: 'Anuncio B2B/negocios con gancho cinematográfico generado con IA para romper el patrón visual del feed y llevar al CTA.'
     },
     {
       id: 'ai-06',
       category: 'ai',
       title: 'Avatar & Compuesto IA · Ads',
-      badge: 'Escala IA',
+      metric: 'Escala IA',
+      hookNote: 'Avatar + escenarios generativos',
       ratio: '9:16',
-      thumb: 'assets/thumbs/ai06_avatar_business.jpg',
+      thumb: '/assets/thumbs/ai06_avatar_business.jpg',
       driveId: '1G5GcU3wEOlxcoM3nubTZ_0un3rV92ZqR',
       desc: 'Composición híbrida con avatar y escenarios IA para producir variantes de anuncios de negocios sin depender de rodajes físicos.'
     },
     {
       id: 'ad-02',
-      category: 'ads',
+      category: 'paid',
       title: 'Hook Test · Variante B',
-      badge: 'Test A/B',
+      metric: 'Test A/B',
+      hookNote: 'Objeción real en sticker nativo',
       ratio: '9:16',
-      thumb: 'assets/thumbs/ad02_hookb.jpg',
+      thumb: '/assets/thumbs/ad02_hookb.jpg',
       driveId: '13ii6_VAXSlfhBx64SqKtf-P0rJhT4eTb',
-      desc: 'Variación de gancho inicial diseñada para testear retención y optimizar el costo por registro frente a la pieza control en Paid Media.'
+      desc: 'Variación de gancho inicial diseñada para reducir fatiga publicitaria y optimizar costo por registro frente a la pieza control.'
     },
     {
       id: 'ad-03',
-      category: 'ads',
+      category: 'paid',
       title: 'Funnel de Registro',
-      badge: 'Leads',
+      metric: 'Leads · Meta Ads',
+      hookNote: 'Plano disruptivo + invitación',
       ratio: '9:16',
-      thumb: 'assets/thumbs/ad03_funnel.jpg',
+      thumb: '/assets/thumbs/ad03_funnel.jpg',
       driveId: '1n70bsdgA02-53PMZZWCDgoPci5_LyDc5',
-      desc: 'Pieza vertical de captación de registros para lanzamiento digital, equilibrando prueba social, ritmo sostenido y llamado a la acción directo.'
+      desc: 'Pieza vertical de captación para lanzamiento digital combinando encuadre llamativo, prueba social y llamado claro.'
     },
     {
       id: 'ad-04',
-      category: 'ads',
+      category: 'organic',
       title: 'Talking Head · Retención',
-      badge: 'Short-Form',
+      metric: 'Short-Form',
+      hookNote: 'Motion graphics + subtítulos',
       ratio: '9:16',
-      thumb: 'assets/thumbs/ad04_talking.jpg',
+      thumb: '/assets/thumbs/ad04_talking.jpg',
       driveId: '1yeuY6xCOrvwM7oS592cooSObhMmFvn2L',
-      desc: 'Edición vertical para marca personal con cortes dinámicos, b-roll contextual y jerarquía tipográfica para maximizar retención en Reels y Shorts.'
+      desc: 'Edición vertical para creador tech con apoyo gráfico dinámico, micro-cortes y lectura veloz en feed.'
     },
     {
       id: 'ai-01',
       category: 'ai',
       title: 'Comercial IA · Etérea',
-      badge: 'IA Generativa',
+      metric: 'IA Generativa',
+      hookNote: 'Runway · Kling · Veo',
       ratio: '9:16',
-      thumb: 'assets/thumbs/ai01_eterea.jpg',
+      thumb: '/assets/thumbs/ai01_eterea.jpg',
       driveId: '1Uuk5skJmE6qpPf_vGxVXgsMjLzuoLMej',
-      desc: 'Pieza publicitaria producida con flujos de video generativo (Runway, Kling, Veo) y dirección de arte comercial orientada a campañas digitales.'
+      desc: 'Comercial vertical producido con flujos de IA generativa y dirección de arte comercial sin costos de rodaje tradicional.'
     }
   ];
 
-  const HORIZONTAL_EXTRAS = [
-    {
-      id: 'ex-reel',
+  const HORIZONTAL_SAMPLES = {
+    showreel: {
       title: 'Showreel Senior Producer',
-      meta: '16:9 · Dirección & Postproducción',
-      badge: 'Showreel',
+      metric: 'Showreel · 16:9',
       ratio: '16:9',
-      thumb: 'assets/thumbs/showreel.jpg',
-      nativeVideo: 'assets/reel-full.mp4',
+      nativeVideo: '/assets/reel-full.mp4',
       driveId: '1nJNnDVssA6hAzgfqTjINELxVhNsHaRDD',
-      desc: 'Compilación de dirección audiovisual, piezas comerciales, campañas digitales y postproducción de alto impacto.'
+      desc: 'Compilación de 60 segundos con dirección audiovisual, campañas digitales, comerciales y postproducción.'
     },
-    {
-      id: 'ex-eanx',
-      title: 'Teaser EdTech · EANX',
-      meta: '16:9 · E-Learning & Lanzamiento',
-      badge: 'EdTech',
+    eanx: {
+      title: 'Teaser EdTech · Universidad EAN (EANX)',
+      metric: 'E-Learning · 16:9',
       ratio: '16:9',
-      thumb: 'assets/thumbs/ed02_eanx.jpg',
       driveId: '1ayzWxjCuXG8JphSf2fFPijTTn2OoIvB1',
-      desc: 'Teaser promocional para producto educativo digital con narrativa ágil orientada a inscripción y posicionamiento.'
+      desc: 'Producción y montaje promocional para plataforma educativa digital con ritmo ágil orientado a inscripción y claridad pedagógica.'
     },
-    {
-      id: 'ex-bmw',
-      title: 'Comercial de Producto · BMW',
-      meta: '16:9 · Marca & Storytelling',
-      badge: 'Comercial',
+    bmw: {
+      title: 'Producción Comercial · BMW',
+      metric: 'Realización · 16:9',
       ratio: '16:9',
-      thumb: 'assets/thumbs/cm01_bmw.jpg',
       driveId: '12b6DswFVcpYRuL8Ihj0xZ7EAYWU2Ih09',
-      desc: 'Producción y montaje comercial destacando diseño, detalle visual y ritmo cinematográfico.'
+      desc: 'Dirección de fotografía, detalle visual y postproducción de alto estándar para marca corporativa.'
     }
-  ];
+  };
 
-  const finePointer = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
-  const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  // Dark-only mode
+  document.documentElement.setAttribute('data-theme', 'dark');
 
-  /* ---------- 1. Sticky Navbar & Mobile Drawer ---------- */
-  const nav = document.querySelector('.nav');
-  const burger = document.getElementById('navBurger');
-  const drawer = document.getElementById('mobileDrawer');
-
-  window.addEventListener('scroll', () => {
-    nav.classList.toggle('is-scrolled', window.scrollY > 36);
-  }, { passive: true });
-
-  function toggleDrawer(force) {
-    const open = typeof force === 'boolean' ? force : !drawer.classList.contains('is-open');
-    drawer.classList.toggle('is-open', open);
-    burger.classList.toggle('is-open', open);
-    burger.setAttribute('aria-expanded', String(open));
-    drawer.setAttribute('aria-hidden', String(!open));
-    document.body.style.overflow = open ? 'hidden' : '';
-  }
-
-  burger.addEventListener('click', () => toggleDrawer());
-  drawer.querySelectorAll('a').forEach((a) => a.addEventListener('click', () => toggleDrawer(false)));
-
-  /* ---------- 2. Kinetic Hero Name (Variable Font Proximity) ---------- */
-  const nameEl = document.getElementById('kineticName');
-  const fullName = 'CAMILO VALENCIA';
-  fullName.split('').forEach((ch, idx) => {
-    const s = document.createElement('span');
-    if (ch === ' ') {
-      s.className = 'gap';
-      s.textContent = ' ';
-    } else {
-      s.textContent = ch;
-    }
-    s.style.animationDelay = `${idx * 38}ms`;
-    nameEl.appendChild(s);
-  });
-
-  const nameLetters = Array.from(nameEl.querySelectorAll('span:not(.gap)'));
-  let mx = window.innerWidth / 2;
-  let my = window.innerHeight / 2;
-
-  if (finePointer && !reduceMotion) {
-    window.addEventListener('mousemove', (e) => {
-      mx = e.clientX;
-      my = e.clientY;
-    }, { passive: true });
-
-    let rafId = null;
-    const heroEl = document.querySelector('.hero');
-
-    function animateLetters() {
-      const rect = heroEl.getBoundingClientRect();
-      if (rect.bottom > 0) {
-        nameLetters.forEach((letter) => {
-          const r = letter.getBoundingClientRect();
-          const dist = Math.hypot(mx - (r.left + r.width / 2), my - (r.top + r.height / 2));
-          const k = Math.max(0, 1 - dist / 300);
-          const wdth = (66 + 56 * k).toFixed(1);
-          const wght = (260 + 420 * k).toFixed(0);
-          letter.style.fontVariationSettings = `'wdth' ${wdth}, 'wght' ${wght}`;
-        });
-      }
-      rafId = requestAnimationFrame(animateLetters);
-    }
-    rafId = requestAnimationFrame(animateLetters);
-  }
-
-  /* ---------- 3. Render 9:16 Video Ads Grid & Filters ---------- */
-  const adsGrid = document.getElementById('adsGrid');
-
-  VERTICAL_ADS.forEach((item) => {
-    const btn = document.createElement('button');
-    btn.type = 'button';
-    btn.className = 'ad-card reveal';
-    btn.dataset.category = item.category;
-    btn.dataset.cursor = 'Play';
-    btn.innerHTML = `
-      <div class="ad-card__media">
-        <img src="${item.thumb}" alt="${item.title}" loading="lazy" />
-        <div class="ad-card__scrim" aria-hidden="true"></div>
-        <span class="ad-card__badge lab">${item.badge}</span>
-        <span class="ad-card__ratio lab">${item.ratio}</span>
-        <span class="ad-card__play" aria-hidden="true"></span>
-      </div>
-      <div class="ad-card__meta">
-        <div class="ad-card__head">
-          <h3>${item.title}</h3>
+  // Render 9:16 Reels Feed (when present on /)
+  const feed = document.getElementById('reelsFeed');
+  if (feed) {
+    REELS.forEach((item) => {
+      const btn = document.createElement('button');
+      btn.type = 'button';
+      btn.className = 'reel-item';
+      btn.dataset.category = item.category;
+      btn.innerHTML = `
+        <div class="reel-item__phone">
+          <div class="reel-item__screen">
+            <img src="${item.thumb}" alt="${item.title}" loading="lazy" />
+            <div class="reel-item__grad" aria-hidden="true"></div>
+            <span class="reel-item__metric">${item.metric}</span>
+            <span class="reel-item__play" aria-hidden="true"></span>
+            <span class="reel-item__overlay-title">${item.hookNote}</span>
+          </div>
         </div>
-        <p>${item.desc}</p>
-      </div>
-    `;
-    btn.addEventListener('click', () => openModal(item));
-    adsGrid.appendChild(btn);
-  });
+        <div class="reel-item__meta">
+          <h3>${item.title}</h3>
+          <p>${item.desc}</p>
+        </div>
+      `;
+      btn.addEventListener('click', () => openModal(item));
+      feed.appendChild(btn);
+    });
 
-  const filterButtons = document.querySelectorAll('.filter');
-  filterButtons.forEach((btn) => {
-    btn.addEventListener('click', () => {
-      const cat = btn.dataset.filter;
-      filterButtons.forEach((b) => {
-        const active = b === btn;
-        b.classList.toggle('is-active', active);
-        b.setAttribute('aria-selected', String(active));
-      });
-      adsGrid.querySelectorAll('.ad-card').forEach((card) => {
-        const show = cat === 'all' || card.dataset.category === cat;
-        card.classList.toggle('is-hidden', !show);
-        if (show) card.classList.add('is-in');
+    const fBtns = document.querySelectorAll('.f-btn');
+    fBtns.forEach((b) => {
+      b.addEventListener('click', () => {
+        const cat = b.dataset.filter;
+        fBtns.forEach((x) => {
+          x.classList.toggle('is-active', x === b);
+          x.setAttribute('aria-selected', String(x === b));
+        });
+        feed.querySelectorAll('.reel-item').forEach((card) => {
+          card.classList.toggle('is-hidden', cat !== 'all' && card.dataset.category !== cat);
+        });
       });
     });
-  });
+  }
 
-  /* ---------- 4. Render Secondary 16:9 Index + Hover Preview ---------- */
-  const extraIndex = document.getElementById('extraIndex');
-  const peekBox = document.getElementById('peekBox');
-  const peekImg = document.getElementById('peekImg');
-
-  HORIZONTAL_EXTRAS.forEach((item) => {
-    const row = document.createElement('button');
-    row.type = 'button';
-    row.className = 'index__row';
-    row.dataset.cursor = 'Ver';
-    row.innerHTML = `
-      <span class="index__title">${item.title}</span>
-      <span class="index__meta lab">
-        <span>${item.meta}</span>
-        <span aria-hidden="true">→</span>
-      </span>
-    `;
-    row.addEventListener('click', () => openModal(item));
-
-    if (finePointer && !reduceMotion) {
-      row.addEventListener('mouseenter', () => {
-        peekImg.src = item.thumb;
-        peekBox.classList.add('is-on');
-      });
-      row.addEventListener('mousemove', (e) => {
-        const x = Math.min(e.clientX + 24, window.innerWidth - 300);
-        const y = Math.max(20, Math.min(e.clientY - 85, window.innerHeight - 190));
-        peekBox.style.transform = `translate3d(${x}px, ${y}px, 0)`;
-      });
-      row.addEventListener('mouseleave', () => {
-        peekBox.classList.remove('is-on');
-      });
-    }
-
-    extraIndex.appendChild(row);
-  });
-
-  /* ---------- 5. Cinema Video Modal ---------- */
+  // Modal Engine (shared across / and /cursos/)
   const modal = document.getElementById('videoModal');
-  const modalShell = document.getElementById('modalShell');
+  const modalBox = document.getElementById('modalBox');
+  const modalTag = document.getElementById('modalTag');
   const modalTitle = document.getElementById('modalTitle');
-  const modalBadge = document.getElementById('modalBadge');
   const modalDesc = document.getElementById('modalDesc');
   const modalPlayer = document.getElementById('modalPlayer');
-  const modalLoader = document.getElementById('modalLoader');
-  const modalDriveLink = document.getElementById('modalDriveLink');
-  const heroBgVideo = document.getElementById('heroBgVideo');
+  const modalDrive = document.getElementById('modalDrive');
+  const heroVideo = document.getElementById('heroPhoneVideo');
 
   function openModal(item) {
-    const isVertical = item.ratio === '9:16';
-    modalShell.classList.toggle('is-vertical', isVertical);
+    if (!modal || !item) return;
+    modalBox.classList.toggle('is-vertical', item.ratio === '9:16');
+    modalTag.textContent = `${item.metric} · ${item.ratio}`;
     modalTitle.textContent = item.title;
-    modalBadge.textContent = `${item.badge} · ${item.ratio}`;
     modalDesc.textContent = item.desc;
-    modalDriveLink.href = `https://drive.google.com/file/d/${item.driveId}/view`;
-
+    modalDrive.href = `https://drive.google.com/file/d/${item.driveId}/view`;
     modalPlayer.innerHTML = '';
-    modalLoader.style.display = 'grid';
 
     if (item.nativeVideo) {
-      const video = document.createElement('video');
-      video.src = item.nativeVideo;
-      video.controls = true;
-      video.autoplay = true;
-      video.playsInline = true;
-      video.addEventListener('loadeddata', () => {
-        modalLoader.style.display = 'none';
-      });
-      modalPlayer.appendChild(video);
+      const v = document.createElement('video');
+      v.src = item.nativeVideo;
+      v.controls = true;
+      v.autoplay = true;
+      v.playsInline = true;
+      modalPlayer.appendChild(v);
     } else {
-      const iframe = document.createElement('iframe');
-      iframe.src = `https://drive.google.com/file/d/${item.driveId}/preview`;
-      iframe.allow = 'autoplay; fullscreen; encrypted-media';
-      iframe.allowFullscreen = true;
-      iframe.title = item.title;
-      iframe.addEventListener('load', () => {
-        modalLoader.style.display = 'none';
-      });
-      modalPlayer.appendChild(iframe);
+      const ifr = document.createElement('iframe');
+      ifr.src = `https://drive.google.com/file/d/${item.driveId}/preview`;
+      ifr.allow = 'autoplay; fullscreen; encrypted-media';
+      ifr.allowFullscreen = true;
+      modalPlayer.appendChild(ifr);
     }
 
-    if (heroBgVideo && !heroBgVideo.paused) {
-      heroBgVideo.pause();
-    }
-
+    if (heroVideo && !heroVideo.paused) heroVideo.pause();
     modal.classList.add('is-open');
     modal.setAttribute('aria-hidden', 'false');
     document.body.style.overflow = 'hidden';
   }
 
   function closeModal() {
-    if (!modal.classList.contains('is-open')) return;
+    if (!modal) return;
     modal.classList.remove('is-open');
     modal.setAttribute('aria-hidden', 'true');
     document.body.style.overflow = '';
-    setTimeout(() => {
-      modalPlayer.innerHTML = '';
-    }, 280);
-    if (heroBgVideo) {
-      heroBgVideo.play().catch(() => {});
-    }
+    setTimeout(() => { modalPlayer.innerHTML = ''; }, 250);
+    if (heroVideo) heroVideo.play().catch(() => {});
   }
 
-  document.getElementById('openReelBtn').addEventListener('click', () => openModal(HORIZONTAL_EXTRAS[0]));
-  document.getElementById('modalCloseBtn').addEventListener('click', closeModal);
-  document.getElementById('modalBackdrop').addEventListener('click', closeModal);
-  window.addEventListener('keydown', (e) => {
-    if (e.key === 'Escape') {
-      closeModal();
-      toggleDrawer(false);
-    }
+  // Play triggers for both vertical (REELS) and horizontal (HORIZONTAL_SAMPLES)
+  document.querySelectorAll('[data-play-id]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const id = btn.dataset.playId;
+      const found = REELS.find((r) => r.id === id) || HORIZONTAL_SAMPLES[id];
+      if (found) openModal(found);
+    });
   });
 
-  /* ---------- 6. Copy Email Button + Live Bogotá Clock ---------- */
-  const copyBtn = document.getElementById('copyEmailBtn');
-  copyBtn.addEventListener('click', async () => {
-    const email = 'visualvalencia@gmail.com';
-    try {
-      await navigator.clipboard.writeText(email);
-    } catch (_) {
-      const ta = document.createElement('textarea');
-      ta.value = email;
-      document.body.appendChild(ta);
-      ta.select();
-      document.execCommand('copy');
-      ta.remove();
-    }
-    copyBtn.textContent = '¡Correo copiado!';
-    copyBtn.classList.add('is-copied');
-    setTimeout(() => {
-      copyBtn.textContent = 'Copiar correo';
-      copyBtn.classList.remove('is-copied');
-    }, 2200);
-  });
+  const openShowreelBtn = document.getElementById('openShowreelBtn');
+  if (openShowreelBtn) openShowreelBtn.addEventListener('click', () => openModal(HORIZONTAL_SAMPLES.showreel));
+  const modalClose = document.getElementById('modalClose');
+  const modalBg = document.getElementById('modalBg');
+  if (modalClose) modalClose.addEventListener('click', closeModal);
+  if (modalBg) modalBg.addEventListener('click', closeModal);
+  window.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeModal(); });
 
-  const clockEl = document.getElementById('bogotaClock');
-  function updateClock() {
-    try {
-      const fmt = new Intl.DateTimeFormat('es-CO', {
-        timeZone: 'America/Bogota',
-        hour: '2-digit',
-        minute: '2-digit',
-        hour12: false
-      });
-      clockEl.textContent = fmt.format(new Date());
-    } catch (_) {
-      clockEl.textContent = 'UTC-5';
-    }
-  }
-  updateClock();
-  setInterval(updateClock, 30000);
-
-  /* ---------- 7. Scroll Reveal ---------- */
-  const reveals = document.querySelectorAll('.reveal');
-  if ('IntersectionObserver' in window && !reduceMotion) {
-    const io = new IntersectionObserver(
-      (entries) => {
-        entries.forEach((entry) => {
-          if (entry.isIntersecting) {
-            entry.target.classList.add('is-in');
-            io.unobserve(entry.target);
-          }
-        });
-      },
-      { threshold: 0.10, rootMargin: '0px 0px -30px 0px' }
-    );
-    reveals.forEach((el) => io.observe(el));
-  } else {
-    reveals.forEach((el) => el.classList.add('is-in'));
-  }
-
-  /* ---------- 8. Magnetic Buttons + Smart Editorial Cursor (Desktop Only) ---------- */
-  if (finePointer && !reduceMotion) {
-    document.querySelectorAll('.mag').forEach((el) => {
-      el.addEventListener('mousemove', (e) => {
-        const r = el.getBoundingClientRect();
-        const dx = (e.clientX - (r.left + r.width / 2)) * 0.22;
-        const dy = (e.clientY - (r.top + r.height / 2)) * 0.28;
-        el.style.transform = `translate3d(${dx}px, ${dy}px, 0)`;
-      });
-      el.addEventListener('mouseleave', () => {
-        el.style.transform = '';
+  // Smart WhatsApp Intent Selector (CRO)
+  const intents = document.querySelectorAll('.intent');
+  const waBtn = document.getElementById('waSmartBtn');
+  if (intents.length && waBtn) {
+    intents.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        intents.forEach((x) => x.classList.toggle('is-active', x === btn));
+        waBtn.href = `https://wa.me/573057635072?text=${encodeURIComponent(btn.dataset.msg)}`;
       });
     });
+  }
 
-    const cursor = document.createElement('div');
-    cursor.className = 'cv-cursor';
-    cursor.setAttribute('aria-hidden', 'true');
-    cursor.innerHTML = '<div class="cv-cursor__dot"></div>';
-    document.body.appendChild(cursor);
-    const dot = cursor.querySelector('.cv-cursor__dot');
+  // Copy email
+  const copyBtn = document.getElementById('copyEmailBtn');
+  if (copyBtn) {
+    copyBtn.addEventListener('click', async () => {
+      try { await navigator.clipboard.writeText('visualvalencia@gmail.com'); } catch (_) {}
+      copyBtn.textContent = '¡Correo copiado!';
+      copyBtn.classList.add('is-copied');
+      setTimeout(() => {
+        copyBtn.textContent = 'Copiar visualvalencia@gmail.com';
+        copyBtn.classList.remove('is-copied');
+      }, 2200);
+    });
+  }
 
-    let cx = -100;
-    let cy = -100;
-    let tx = -100;
-    let ty = -100;
+  // Full-Page Interactive 9:16 Kinetic Sprite Ripple (Dark-Mode Only, pure black at rest)
+  const fxCanvas = document.getElementById('heroFx');
+  const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-    window.addEventListener('mousemove', (e) => {
-      tx = e.clientX;
-      ty = e.clientY;
-      cursor.classList.add('is-visible');
+  if (fxCanvas && !reduceMotion) {
+    const ctx = fxCanvas.getContext('2d');
+    const STEP = 26;
+    const RADIUS = 235;
+    let cw = 0;
+    let ch = 0;
+    let dpr = Math.min(window.devicePixelRatio || 1, 2);
+    let cells = [];
+    let trail = [];
+    let pointer = { x: -9999, y: -9999, active: false };
+    let rafId = null;
 
-      const target = e.target.closest('[data-cursor]');
-      if (target) {
-        dot.textContent = target.getAttribute('data-cursor');
-        cursor.classList.add('has-label');
-      } else {
-        dot.textContent = '';
-        cursor.classList.remove('has-label');
+    function buildGrid() {
+      cw = Math.max(1, window.innerWidth);
+      ch = Math.max(1, window.innerHeight);
+      dpr = Math.min(window.devicePixelRatio || 1, 2);
+      fxCanvas.width = cw * dpr;
+      fxCanvas.height = ch * dpr;
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+
+      cells = [];
+      const cols = Math.ceil(cw / STEP) + 1;
+      const rows = Math.ceil(ch / STEP) + 1;
+      const offX = (cw - (cols - 1) * STEP) * 0.5;
+      const offY = (ch - (rows - 1) * STEP) * 0.5;
+      for (let r = 0; r < rows; r++) {
+        for (let c = 0; c < cols; c++) {
+          cells.push({ x: offX + c * STEP, y: offY + r * STEP, energy: 0, angle: 0 });
+        }
       }
+      drawFrame();
+    }
+
+    function drawRoundBar(x, y, w, h, rad, angle) {
+      ctx.save();
+      ctx.translate(x, y);
+      if (angle) ctx.rotate(angle);
+      ctx.beginPath();
+      ctx.roundRect(-w * 0.5, -h * 0.5, w, h, rad);
+      ctx.fill();
+      ctx.restore();
+    }
+
+    function drawFrame() {
+      ctx.clearRect(0, 0, cw, ch);
+      let anyEnergy = false;
+
+      for (let i = trail.length - 1; i >= 0; i--) {
+        trail[i].life -= 0.028;
+        trail[i].r += 2.5;
+        if (trail[i].life <= 0) trail.splice(i, 1);
+      }
+
+      for (let i = 0; i < cells.length; i++) {
+        const cell = cells[i];
+        let target = 0;
+        let targetAngle = 0;
+
+        if (pointer.active) {
+          const dx = cell.x - pointer.x;
+          const dy = cell.y - pointer.y;
+          const dist = Math.hypot(dx, dy);
+          if (dist < RADIUS) {
+            const norm = dist / RADIUS;
+            const ring = Math.sin(norm * Math.PI);
+            const core = (1 - norm) * 0.45;
+            target = Math.max(target, Math.min(1, ring * 0.95 + core));
+            targetAngle = Math.atan2(dy, dx) * 0.22 * (1 - norm);
+          }
+        }
+
+        for (let t = 0; t < trail.length; t++) {
+          const tr = trail[t];
+          const dist = Math.hypot(cell.x - tr.x, cell.y - tr.y);
+          const band = Math.abs(dist - tr.r);
+          if (band < 72) {
+            const wave = (1 - band / 72) * tr.life * 0.85;
+            if (wave > target) target = wave;
+          }
+        }
+
+        cell.energy += (target - cell.energy) * (target > cell.energy ? 0.22 : 0.085);
+        cell.angle += (targetAngle - cell.angle) * 0.14;
+
+        if (cell.energy < 0.004) cell.energy = 0;
+        if (cell.energy > 0) anyEnergy = true;
+
+        const e = cell.energy;
+        if (e <= 0.008) continue;
+
+        const barW = 2.0 + e * 4.4;
+        const barH = 4.6 + e * 15.4;
+        const alpha = e * 0.42;
+
+        if (e > 0.14) {
+          const mix = Math.min(1, (e - 0.14) * 1.35);
+          const r = Math.round(215 - 156 * mix);
+          const g = Math.round(220 + 14 * mix);
+          const b = Math.round(230 - 108 * mix);
+          ctx.fillStyle = `rgba(${r},${g},${b},${alpha.toFixed(3)})`;
+        } else {
+          ctx.fillStyle = `rgba(255,255,255,${alpha.toFixed(3)})`;
+        }
+
+        drawRoundBar(cell.x, cell.y, barW, barH, barW * 0.5, cell.angle);
+      }
+
+      if (anyEnergy || pointer.active || trail.length > 0) {
+        rafId = requestAnimationFrame(drawFrame);
+      } else {
+        rafId = null;
+      }
+    }
+
+    function ensureLoop() {
+      if (!rafId) rafId = requestAnimationFrame(drawFrame);
+    }
+
+    let lastTrailTime = 0;
+    window.addEventListener('pointermove', (e) => {
+      pointer.x = e.clientX;
+      pointer.y = e.clientY;
+      pointer.active = true;
+      const now = performance.now();
+      if (now - lastTrailTime > 52) {
+        trail.push({ x: pointer.x, y: pointer.y, r: 22, life: 0.76 });
+        if (trail.length > 10) trail.shift();
+        lastTrailTime = now;
+      }
+      ensureLoop();
     }, { passive: true });
 
-    document.addEventListener('mouseleave', () => cursor.classList.remove('is-visible'));
+    document.addEventListener('pointerleave', () => {
+      pointer.active = false;
+      ensureLoop();
+    });
 
-    function tickCursor() {
-      cx += (tx - cx) * 0.22;
-      cy += (ty - cy) * 0.22;
-      cursor.style.left = `${cx}px`;
-      cursor.style.top = `${cy}px`;
-      requestAnimationFrame(tickCursor);
-    }
-    requestAnimationFrame(tickCursor);
+    window.addEventListener('resize', buildGrid);
+    buildGrid();
   }
 })();
