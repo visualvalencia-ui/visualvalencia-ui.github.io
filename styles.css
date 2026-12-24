@@ -924,7 +924,7 @@ picture { display: block; }
   .hero__grid { grid-template-columns: 1fr; text-align: left; }
   .process-strip { grid-template-columns: 1fr; }
   .bio-card { grid-template-columns: 1fr; }
-  .bio-card__photo { order: 0; max-width: 260px; min-height: 0; aspect-ratio: 4 / 5; margin: 0 auto; }
+  .bio-card__photo { order: 0; width: 100%; max-width: 260px; min-height: 0; aspect-ratio: 4 / 5; margin: 0 auto; }
   .ab-card { grid-template-columns: 1fr; }
   .ab-card__thumb { min-height: 320px; }
   .courses-grid { grid-template-columns: 1fr; }
