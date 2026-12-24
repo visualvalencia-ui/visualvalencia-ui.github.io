@@ -10,6 +10,9 @@
       hookNote: 'Personajes 3D + lip-sync (0–3s)',
       ratio: '9:16',
       thumb: '/assets/thumbs/ai03_3d_nutrition.jpg',
+      webp: '/assets/thumbs/ai03_3d_nutrition.webp',
+      width: 560,
+      height: 996,
       driveId: '17qiywooiJqYNCsMuyZ2sBTWkybVB1lFG',
       desc: 'Anuncio vertical con personajes 3D generados con IA, lip-sync y narrativa de respuesta directa para detener el scroll en 3 segundos.'
     },
@@ -21,6 +24,9 @@
       hookNote: 'Storytelling médico visual',
       ratio: '9:16',
       thumb: '/assets/thumbs/ai04_thyroid_vsl.jpg',
+      webp: '/assets/thumbs/ai04_thyroid_vsl.webp',
+      width: 560,
+      height: 996,
       driveId: '1hJ4KUQ99OMBT19NSrh4reRqQ4Acm3yUe',
       desc: 'Micro-VSL de salud producido con IA generativa para explicar síntomas complejos de forma visual, empática y orientada a conversión.'
     },
@@ -32,6 +38,9 @@
       hookNote: 'Hook POV Split-Screen (0–3s)',
       ratio: '9:16',
       thumb: '/assets/thumbs/ad01_ctr26.jpg',
+      webp: '/assets/thumbs/ad01_ctr26.webp',
+      width: 560,
+      height: 996,
       driveId: '1EQXWrW9kNY6tHh8uBmkXWmuh8S0Affd8',
       desc: 'Anuncio de respuesta directa para infoproducto (María Montemayor) con hook visual en 3 segundos y CTA directo a registro.'
     },
@@ -43,6 +52,9 @@
       hookNote: 'Apertura cinematográfica IA',
       ratio: '9:16',
       thumb: '/assets/thumbs/ai05_hook_business.jpg',
+      webp: '/assets/thumbs/ai05_hook_business.webp',
+      width: 560,
+      height: 996,
       driveId: '1IPYlwXvq1nf0H4AKXg5AQFWi1wee3eur',
       desc: 'Anuncio B2B/negocios con gancho cinematográfico generado con IA para romper el patrón visual del feed y llevar al CTA.'
     },
@@ -54,6 +66,9 @@
       hookNote: 'Avatar + escenarios generativos',
       ratio: '9:16',
       thumb: '/assets/thumbs/ai06_avatar_business.jpg',
+      webp: '/assets/thumbs/ai06_avatar_business.webp',
+      width: 560,
+      height: 747,
       driveId: '1G5GcU3wEOlxcoM3nubTZ_0un3rV92ZqR',
       desc: 'Composición híbrida con avatar y escenarios IA para producir variantes de anuncios de negocios sin depender de rodajes físicos.'
     },
@@ -65,6 +80,9 @@
       hookNote: 'Objeción real en sticker nativo',
       ratio: '9:16',
       thumb: '/assets/thumbs/ad02_hookb.jpg',
+      webp: '/assets/thumbs/ad02_hookb.webp',
+      width: 560,
+      height: 996,
       driveId: '13ii6_VAXSlfhBx64SqKtf-P0rJhT4eTb',
       desc: 'Variación de gancho inicial diseñada para reducir fatiga publicitaria y optimizar costo por registro frente a la pieza control.'
     },
@@ -76,6 +94,9 @@
       hookNote: 'Plano disruptivo + invitación',
       ratio: '9:16',
       thumb: '/assets/thumbs/ad03_funnel.jpg',
+      webp: '/assets/thumbs/ad03_funnel.webp',
+      width: 560,
+      height: 996,
       driveId: '1n70bsdgA02-53PMZZWCDgoPci5_LyDc5',
       desc: 'Pieza vertical de captación para lanzamiento digital combinando encuadre llamativo, prueba social y llamado claro.'
     },
@@ -87,6 +108,9 @@
       hookNote: 'Motion graphics + subtítulos',
       ratio: '9:16',
       thumb: '/assets/thumbs/ad04_talking.jpg',
+      webp: '/assets/thumbs/ad04_talking.webp',
+      width: 560,
+      height: 996,
       driveId: '1yeuY6xCOrvwM7oS592cooSObhMmFvn2L',
       desc: 'Edición vertical para creador tech con apoyo gráfico dinámico, micro-cortes y lectura veloz en feed.'
     },
@@ -98,6 +122,9 @@
       hookNote: 'Runway · Kling · Veo',
       ratio: '9:16',
       thumb: '/assets/thumbs/ai01_eterea.jpg',
+      webp: '/assets/thumbs/ai01_eterea.webp',
+      width: 560,
+      height: 996,
       driveId: '1Uuk5skJmE6qpPf_vGxVXgsMjLzuoLMej',
       desc: 'Comercial vertical producido con flujos de IA generativa y dirección de arte comercial sin costos de rodaje tradicional.'
     }
@@ -105,6 +132,7 @@
 
   const HORIZONTAL_SAMPLES = {
     showreel: {
+      id: 'showreel',
       title: 'Showreel Senior Producer',
       metric: 'Showreel · 16:9',
       ratio: '16:9',
@@ -113,6 +141,7 @@
       desc: 'Compilación de 60 segundos con dirección audiovisual, campañas digitales, comerciales y postproducción.'
     },
     eanx: {
+      id: 'eanx',
       title: 'Teaser EdTech · Universidad EAN (EANX)',
       metric: 'E-Learning · 16:9',
       ratio: '16:9',
@@ -120,6 +149,7 @@
       desc: 'Producción y montaje promocional para plataforma educativa digital con ritmo ágil orientado a inscripción y claridad pedagógica.'
     },
     bmw: {
+      id: 'bmw',
       title: 'Producción Comercial · BMW',
       metric: 'Realización · 16:9',
       ratio: '16:9',
@@ -127,6 +157,22 @@
       desc: 'Dirección de fotografía, detalle visual y postproducción de alto estándar para marca corporativa.'
     }
   };
+
+  const pageKey = window.location.pathname.includes('/cursos') ? 'cursos' : 'home';
+
+  function trackEvent(name, data) {
+    try {
+      if (typeof window.va === 'function') {
+        window.va('event', { name, data });
+      }
+    } catch (_) {}
+  }
+
+  function getActiveIntentKey() {
+    const active = document.querySelector('.intent.is-active');
+    if (active && active.dataset.intentKey) return active.dataset.intentKey;
+    return pageKey === 'cursos' ? 'grabar_bogota' : 'video_ads_paid';
+  }
 
   // Dark-only mode
   document.documentElement.setAttribute('data-theme', 'dark');
@@ -142,7 +188,10 @@
       btn.innerHTML = `
         <div class="reel-item__phone">
           <div class="reel-item__screen">
-            <img src="${item.thumb}" alt="${item.title}" loading="lazy" />
+            <picture>
+              <source srcset="${item.webp}" type="image/webp" />
+              <img src="${item.thumb}" alt="${item.title}" width="${item.width}" height="${item.height}" loading="lazy" decoding="async" />
+            </picture>
             <div class="reel-item__grad" aria-hidden="true"></div>
             <span class="reel-item__metric">${item.metric}</span>
             <span class="reel-item__play" aria-hidden="true"></span>
@@ -185,6 +234,11 @@
 
   function openModal(item) {
     if (!modal || !item) return;
+    trackEvent('video_open', {
+      page: pageKey,
+      video_id: item.id || 'video',
+      ratio: item.ratio || '16:9'
+    });
     modalBox.classList.toggle('is-vertical', item.ratio === '9:16');
     modalTag.textContent = `${item.metric} · ${item.ratio}`;
     modalTitle.textContent = item.title;
@@ -239,22 +293,102 @@
   if (modalBg) modalBg.addEventListener('click', closeModal);
   window.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeModal(); });
 
-  // Smart WhatsApp Intent Selector (CRO)
+  // Smart WhatsApp & Email Intent Selector (CRO)
   const intents = document.querySelectorAll('.intent');
   const waBtn = document.getElementById('waSmartBtn');
-  if (intents.length && waBtn) {
+  const emailBtn = document.getElementById('emailSmartBtn');
+
+  function syncSmartCtas(btn) {
+    if (!btn) return;
+    const msg = btn.dataset.msg || '';
+    const subject = btn.dataset.emailSubject || (
+      pageKey === 'cursos'
+        ? 'Cotización Grabación y Producción de Curso Online — visualvalencia.com/cursos/'
+        : 'Cotización Video Ads con IA — visualvalencia.com'
+    );
+    if (waBtn && msg) {
+      waBtn.href = `https://wa.me/573057635072?text=${encodeURIComponent(msg)}`;
+    }
+    if (emailBtn && msg) {
+      emailBtn.href = `mailto:visualvalencia@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(msg)}`;
+    }
+  }
+
+  if (intents.length) {
+    const initialActive = document.querySelector('.intent.is-active') || intents[0];
+    syncSmartCtas(initialActive);
+
     intents.forEach((btn) => {
       btn.addEventListener('click', () => {
-        intents.forEach((x) => x.classList.toggle('is-active', x === btn));
-        waBtn.href = `https://wa.me/573057635072?text=${encodeURIComponent(btn.dataset.msg)}`;
+        intents.forEach((x) => {
+          const isSelected = x === btn;
+          x.classList.toggle('is-active', isSelected);
+          if (x.getAttribute('role') === 'radio') {
+            x.setAttribute('aria-checked', String(isSelected));
+          }
+        });
+        syncSmartCtas(btn);
+        trackEvent('intent_select', {
+          page: pageKey,
+          intent: btn.dataset.intentKey || 'unknown'
+        });
       });
     });
   }
 
-  // Copy email
+  // Differentiated WhatsApp click tracking (non-blocking)
+  document.querySelectorAll('[data-track="whatsapp_hero"]').forEach((link) => {
+    link.addEventListener('click', () => {
+      trackEvent('whatsapp_click', {
+        page: pageKey,
+        placement: 'hero',
+        intent: pageKey === 'cursos' ? 'curso_hero' : 'video_ads_hero'
+      });
+    });
+  });
+
+  if (waBtn) {
+    waBtn.addEventListener('click', () => {
+      trackEvent('whatsapp_click', {
+        page: pageKey,
+        placement: 'intake',
+        intent: getActiveIntentKey()
+      });
+    });
+  }
+
+  // Prefilled mailto & Copy email tracking (non-blocking)
+  if (emailBtn) {
+    emailBtn.addEventListener('click', () => {
+      trackEvent('email_action', {
+        page: pageKey,
+        method: 'mailto',
+        placement: 'intake',
+        intent: getActiveIntentKey()
+      });
+    });
+  }
+
+  document.querySelectorAll('footer a[href^="mailto:"]').forEach((link) => {
+    link.addEventListener('click', () => {
+      trackEvent('email_action', {
+        page: pageKey,
+        method: 'mailto',
+        placement: 'footer',
+        intent: pageKey === 'cursos' ? 'cursos_footer' : 'video_ads_footer'
+      });
+    });
+  });
+
   const copyBtn = document.getElementById('copyEmailBtn');
   if (copyBtn) {
     copyBtn.addEventListener('click', async () => {
+      trackEvent('email_action', {
+        page: pageKey,
+        method: 'copy',
+        placement: 'intake',
+        intent: getActiveIntentKey()
+      });
       try { await navigator.clipboard.writeText('visualvalencia@gmail.com'); } catch (_) {}
       copyBtn.textContent = '¡Correo copiado!';
       copyBtn.classList.add('is-copied');
@@ -264,6 +398,30 @@
       }, 2200);
     });
   }
+
+  // CV Download tracking (non-blocking)
+  document.querySelectorAll('a[download]').forEach((link) => {
+    link.addEventListener('click', () => {
+      trackEvent('cv_download', {
+        page: pageKey,
+        placement: link.dataset.placement || 'bio'
+      });
+    });
+  });
+
+  // Cross-route navigation tracking (/ <-> /cursos/, non-blocking)
+  document.querySelectorAll('a[href="/cursos/"], a[href="/"]').forEach((link) => {
+    const targetHref = link.getAttribute('href');
+    const targetRoute = targetHref === '/cursos/' ? 'cursos' : 'home';
+    if (targetRoute !== pageKey) {
+      link.addEventListener('click', () => {
+        trackEvent('route_switch', {
+          from: pageKey,
+          to: targetRoute
+        });
+      });
+    }
+  });
 
   // Full-Page Interactive 9:16 Kinetic Sprite Ripple (Dark-Mode Only, pure black at rest)
   const fxCanvas = document.getElementById('heroFx');

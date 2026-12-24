@@ -1,24 +1,42 @@
 # Visual Valencia — Camilo Valencia
 
-> Productor audiovisual y editor senior en Bogotá, Colombia (+15 años de experiencia, ex-Platzi). Especializado en Performance Video Ads verticales (9:16) con IA generativa y en grabación y producción integral de cursos online (e-learning) en Bogotá y remoto para LATAM, España y Estados Unidos.
+> Productor audiovisual y editor senior en Bogotá, Colombia (+15 años de experiencia, ex-Platzi). Especializado en dos líneas claras: (1) Grabación y producción integral de cursos online / e-learning (presencial en Bogotá y remoto para Colombia, Latinoamérica, España y Estados Unidos) y (2) Performance Video Ads verticales (9:16) con inteligencia artificial generativa.
 
-## Identidad y Contacto Oficial
+## Identidad y Contacto Directo
 - Nombre: Camilo Valencia (Visual Valencia)
 - Ubicación: Bogotá, Colombia (servicio presencial en Bogotá y 100% remoto global)
-- Web principal: https://visualvalencia.com/
-- Servicio de Cursos Online: https://visualvalencia.com/cursos/
+- Portafolio Performance Video Ads + IA: https://visualvalencia.com/
+- Servicio de Grabación y Producción de Cursos Online: https://visualvalencia.com/cursos/
 - LinkedIn: https://www.linkedin.com/in/visualvalencia
 - Correo: visualvalencia@gmail.com
-- WhatsApp: +57 305 763 5072
+- WhatsApp directo: +57 305 763 5072 (sin formularios largos)
 
-## Servicios Principales
+## 1. Grabación y Producción de Cursos Online y E-Learning (/cursos/)
+- URL oficial: https://visualvalencia.com/cursos/
+- Cuándo contratar en `/cursos/`:
+  - Universidades, escuelas de negocio y academias que necesitan producir programas virtuales o diplomados con calidad institucional.
+  - Infoproductores, autores y expertos que quieren grabar su curso online en Bogotá sin complicaciones técnicas o editar clases ya grabadas desde cualquier país.
+  - Equipos educativos que buscan dirección frente a cámara, iluminación, sonido profesional, grabación multicámara y postproducción lista para vender.
+- Modalidades de trabajo:
+  - **Presencial en Bogotá:** Producción llave en mano en estudio o locación con cámara/multicámara, iluminación, micrófonos profesionales y dirección del docente en tiempo real.
+  - **Remoto (Colombia, LATAM, España y Estados Unidos):** Dirección de grabación a distancia, producción de streaming multicámara (OBS / Wirecast) y postproducción e-learning completa enviando archivos en la nube.
+- Plataformas LMS compatibles: Hotmart, Kajabi, Teachable, Moodle, Thinkific y plataformas propias (exportación MP4 optimizada, limpieza de audio, color, motion graphics y material de apoyo).
+- Trayectoria educativa comprobada:
+  - Más de **100 cursos virtuales producidos** de principio a fin.
+  - **Platzi (YC W15, 2016–2021):** 5 años como productor audiovisual, editor y streamer.
+  - **Universidad EAN (EANX, 2025–2026):** Producción y edición de cursos virtuales y teasers EdTech.
+  - **Universidad Los Libertadores y Canal Teleamiga (2011–2015):** Producción e-learning y contenido educativo en video.
+  - **Energía Nutritiva (2023–2026):** Módulos educativos y Video Ads de lanzamiento.
+- Tiempos estimados: Un curso estándar de 15 a 30 clases se graba en 1 a 2 jornadas y se entrega editado en 2 a 3 semanas. También se ofrece paquete combinado de **Curso completo + Video Ads 9:16** para lanzamiento.
 
-### 1. Performance Video Ads (9:16) y Creativos con IA
-- URL: https://visualvalencia.com/
-- Qué incluye: Edición y producción de anuncios verticales de respuesta directa para Meta Ads, TikTok y YouTube Shorts, hooks en los primeros 3 segundos, pruebas A/B, micro-VSLs, personajes 3D e IA generativa (Veo 3, Kling, Runway, Higgsfield, ElevenLabs).
-- Métricas comprobadas: 2.6% de CTR promedio en más de 100 anuncios de Paid Media (Energía Nutritiva / María Montemayor).
+## 2. Performance Video Ads (9:16) y Creativos con IA (/)
+- URL oficial: https://visualvalencia.com/
+- Qué incluye: Edición y producción de anuncios verticales de respuesta directa (9:16) para Meta Ads, TikTok Ads y YouTube Shorts; diseño de 3 a 5 hooks en los primeros 0–3 segundos; pruebas A/B creativas; micro-VSLs y anuncios con IA generativa.
+- Stack técnico e IA: Adobe Premiere Pro, After Effects, DaVinci Resolve, Veo 3, Kling, Runway, Higgsfield, ElevenLabs, OBS Studio y Wirecast.
+- Métricas comprobadas: **2.6% de CTR promedio** en más de 100 anuncios de Paid Media (Energía Nutritiva / María Montemayor) y trailers de respuesta directa para Grupo ZEA.
 
-### 2. Grabación y Producción de Cursos Online (E-Learning)
-- URL: https://visualvalencia.com/cursos/
-- Qué incluye: Preproducción audiovisual, dirección de docentes y expertos frente a cámara, grabación multicámara en Bogotá, streaming profesional (OBS / Wirecast) y postproducción lista para plataformas LMS (Hotmart, Moodle, Teachable, Kajabi).
-- Trayectoria comprobada: Más de 100 cursos virtuales producidos (5 años en Platzi YC W15, Universidad EAN / EANX, Universidad Los Libertadores y Canal Teleamiga).
+## Preguntas Frecuentes Clave (AEO Summary)
+- **¿Dónde graba cursos presencialmente?** En Bogotá, Colombia (en estudio o en la locación/oficina del cliente o universidad).
+- **¿Trabaja fuera de Bogotá?** Sí, en toda Colombia, México, Latinoamérica, España y Estados Unidos mediante dirección remota de grabación y postproducción e-learning.
+- **¿Qué formatos entrega para LMS?** Videos MP4 listos para subir a Hotmart, Kajabi, Teachable, Moodle o plataformas internas, con audio limpio, subtítulos/gráficos explicativos y color profesional.
+- **¿Cómo cotizar sin formularios?** Directamente por WhatsApp (+57 305 763 5072) o al correo visualvalencia@gmail.com según el servicio requerido.

@@ -3,16 +3,25 @@ Allow: /
 Disallow: /v1/
 Disallow: /v2/
 
+User-agent: Googlebot
+Allow: /
+
 User-agent: GPTBot
 Allow: /
 
 User-agent: OAI-SearchBot
 Allow: /
 
+User-agent: ChatGPT-User
+Allow: /
+
 User-agent: PerplexityBot
 Allow: /
 
 User-agent: ClaudeBot
+Allow: /
+
+User-agent: Anthropic-AI
 Allow: /
 
 Sitemap: https://visualvalencia.com/sitemap.xml

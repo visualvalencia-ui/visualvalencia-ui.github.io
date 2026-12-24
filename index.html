@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Camilo Valencia — Video Ads con IA (9:16) | Ex-Platzi</title>
-  <meta name="description" content="Productor audiovisual y editor senior (+15 años, ex-Platzi). Video Ads 9:16 con 2.6% CTR, hooks 0–3s, Test A/B e IA generativa en Bogotá y remoto." />
+  <title>Camilo Valencia — Video Ads con IA (9:16) | Productor</title>
+  <meta name="description" content="Editor de video ads con IA y productor audiovisual (+15 años, ex-Platzi). Anuncios 9:16 para Meta Ads y TikTok con 2.6% CTR, hooks 0–3s y Test A/B." />
   <meta name="robots" content="index, follow, max-image-preview:large" />
   <link rel="canonical" href="https://visualvalencia.com/" />
   <meta property="og:type" content="website" />
@@ -12,13 +12,17 @@
   <meta property="og:site_name" content="Visual Valencia — Camilo Valencia" />
   <meta property="og:url" content="https://visualvalencia.com/" />
   <meta property="og:title" content="Camilo Valencia — Video Ads con IA (9:16) y Producción Audiovisual" />
-  <meta property="og:description" content="Producción de video con IA pensada para retener y vender. 2.6% CTR promedio en +100 anuncios, ex-Platzi (+100 cursos). Remoto LATAM, España y USA." />
+  <meta property="og:description" content="Producción de video con IA pensada para retener y vender. 2.6% CTR promedio en +100 anuncios, ex-Platzi (+100 cursos). Bogotá y remoto LATAM, España y USA." />
   <meta property="og:image" content="https://visualvalencia.com/assets/camilo-portrait.jpg" />
+  <meta property="og:image:width" content="800" />
+  <meta property="og:image:height" content="1000" />
+  <meta property="og:image:alt" content="Camilo Valencia — Productor Audiovisual y Editor de Video Ads con IA" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Camilo Valencia — Video Ads con IA (9:16) y Producción Audiovisual" />
   <meta name="twitter:description" content="2.6% CTR promedio en Video Ads 9:16, hooks 0–3s, variaciones A/B e IA generativa. Ex-Platzi · Bogotá & Remoto Global." />
   <meta name="twitter:image" content="https://visualvalencia.com/assets/camilo-portrait.jpg" />
-  <meta name="theme-color" content="#0B0B0D" />
+  <meta name="twitter:image:alt" content="Camilo Valencia — Productor Audiovisual y Editor de Video Ads con IA" />
+  <meta name="theme-color" content="#0A0A0C" />
   <link rel="icon" href="/favicon.ico?v=2" sizes="any" />
   <link rel="icon" type="image/png" sizes="32x32" href="/assets/icons/favicon-32.png?v=2" />
   <link rel="icon" type="image/png" sizes="16x16" href="/assets/icons/favicon-16.png?v=2" />
@@ -26,8 +30,18 @@
   <link rel="manifest" href="/manifest.webmanifest" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="/styles.css?v=10" />
+  <link rel="preload" href="/styles.css?v=11" as="style" />
+  <link rel="preload" as="image" href="/assets/thumbs/hero_collage_poster.webp" fetchpriority="high" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Space+Grotesk:wght@500;600;700&display=swap"
+    rel="stylesheet"
+    media="print"
+    onload="this.media='all'"
+  />
+  <noscript>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  </noscript>
+  <link rel="stylesheet" href="/styles.css?v=11" />
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -43,9 +57,11 @@
         "email": "mailto:visualvalencia@gmail.com",
         "telephone": "+57-305-763-5072",
         "image": "https://visualvalencia.com/assets/camilo-portrait.jpg",
+        "knowsLanguage": ["es", "en"],
         "address": {
           "@type": "PostalAddress",
           "addressLocality": "Bogotá",
+          "addressRegion": "Bogotá D.C.",
           "addressCountry": "CO"
         },
         "sameAs": [
@@ -58,10 +74,28 @@
           "Generative AI Video Production",
           "Direct Response Video Editing",
           "E-Learning Course Production",
+          "Veo 3",
+          "Kling AI",
+          "Runway",
+          "ElevenLabs",
           "Adobe Premiere Pro",
           "After Effects",
           "DaVinci Resolve"
-        ]
+        ],
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "Servicios Audiovisuales — Visual Valencia",
+          "itemListElement": [
+            {
+              "@type": "Offer",
+              "itemOffered": { "@id": "https://visualvalencia.com/#video-ads-service" }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": { "@id": "https://visualvalencia.com/cursos/#elearning-service" }
+            }
+          ]
+        }
       },
       {
         "@type": "WebSite",
@@ -72,14 +106,89 @@
         "publisher": { "@id": "https://visualvalencia.com/#person" }
       },
       {
+        "@type": "WebPage",
+        "@id": "https://visualvalencia.com/#webpage",
+        "url": "https://visualvalencia.com/",
+        "name": "Camilo Valencia — Video Ads con IA (9:16) | Productor",
+        "description": "Portafolio de Performance Video Ads 9:16 y creativos con IA generativa para Meta Ads, TikTok y Reels. 2.6% CTR promedio. Bogotá y remoto LATAM, España y USA.",
+        "inLanguage": "es",
+        "isPartOf": { "@id": "https://visualvalencia.com/#website" },
+        "about": { "@id": "https://visualvalencia.com/#person" },
+        "mainEntity": { "@id": "https://visualvalencia.com/#video-ads-service" },
+        "breadcrumb": { "@id": "https://visualvalencia.com/#breadcrumb" },
+        "primaryImageOfPage": {
+          "@type": "ImageObject",
+          "url": "https://visualvalencia.com/assets/camilo-portrait.jpg",
+          "width": 800,
+          "height": 1000
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://visualvalencia.com/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Inicio — Video Ads con IA",
+            "item": "https://visualvalencia.com/"
+          }
+        ]
+      },
+      {
         "@type": "Service",
         "@id": "https://visualvalencia.com/#video-ads-service",
         "name": "Producción de Performance Video Ads 9:16 y Anuncios con IA",
         "serviceType": "Performance Video Ads & AI Creative Production",
         "provider": { "@id": "https://visualvalencia.com/#person" },
-        "areaServed": ["Colombia", "México", "España", "Estados Unidos", "Latinoamérica"],
-        "description": "Edición y producción de Video Ads verticales (9:16) para Meta Ads, TikTok y YouTube Shorts: hooks en 0–3 segundos, variaciones A/B, micro-VSLs y creativos con IA generativa para marcas, infoproductos y agencias de tráfico pago.",
+        "areaServed": [
+          { "@type": "City", "name": "Bogotá" },
+          { "@type": "Country", "name": "Colombia" },
+          { "@type": "Country", "name": "México" },
+          { "@type": "Country", "name": "España" },
+          { "@type": "Country", "name": "Estados Unidos" },
+          { "@type": "Place", "name": "Latinoamérica" }
+        ],
+        "serviceOutput": "Anuncios verticales 9:16 listos para pauta en Meta Ads, TikTok Ads y YouTube Shorts con 3–5 hooks iniciales y variantes A/B.",
+        "description": "Edición y producción de Video Ads verticales (9:16) para Meta Ads, TikTok y YouTube Shorts: hooks en 0–3 segundos, variaciones A/B, micro-VSLs y creativos con IA generativa (Veo 3, Kling, Runway, Higgsfield, ElevenLabs) para marcas, infoproductos y agencias de tráfico pago.",
         "url": "https://visualvalencia.com/"
+      },
+      {
+        "@type": "VideoObject",
+        "@id": "https://visualvalencia.com/#showreel-video",
+        "name": "Showreel Senior Producer — Camilo Valencia",
+        "description": "Compilación de 60 segundos con dirección audiovisual, Performance Video Ads, comerciales y postproducción.",
+        "thumbnailUrl": "https://visualvalencia.com/assets/thumbs/showreel.jpg",
+        "contentUrl": "https://visualvalencia.com/assets/reel-full.mp4",
+        "embedUrl": "https://visualvalencia.com/",
+        "uploadDate": "2026-06-01T00:00:00Z",
+        "duration": "PT60S",
+        "inLanguage": "es",
+        "creator": { "@id": "https://visualvalencia.com/#person" }
+      },
+      {
+        "@type": "VideoObject",
+        "@id": "https://visualvalencia.com/#collage-video",
+        "name": "Collage Performance Video Ads 9:16 con IA — Visual Valencia",
+        "description": "Loop 3x3 con 9 ejemplos de Video Ads verticales (9:16), hooks 0–3s y anuncios generados con IA (2.6% CTR promedio).",
+        "thumbnailUrl": "https://visualvalencia.com/assets/thumbs/hero_collage_poster.jpg",
+        "contentUrl": "https://visualvalencia.com/assets/hero-collage-loop-9x16.mp4",
+        "embedUrl": "https://visualvalencia.com/",
+        "uploadDate": "2026-12-16T00:00:00Z",
+        "duration": "PT12S",
+        "inLanguage": "es",
+        "creator": { "@id": "https://visualvalencia.com/#person" }
+      },
+      {
+        "@type": "CreativeWork",
+        "@id": "https://visualvalencia.com/#ab-case-study",
+        "name": "Caso de estudio Test A/B: Hook POV Split-Screen vs Hook Nativo (2.6% CTR)",
+        "description": "Comparativa de iteración creativa en los primeros 3 segundos para campañas de respuesta directa en Meta Ads (María Montemayor / Energía Nutritiva).",
+        "image": [
+          "https://visualvalencia.com/assets/thumbs/ad01_ctr26.jpg",
+          "https://visualvalencia.com/assets/thumbs/ad02_hookb.jpg"
+        ],
+        "author": { "@id": "https://visualvalencia.com/#person" }
       }
     ]
   }
@@ -92,7 +201,7 @@
   <header class="nav">
     <div class="wrap nav__inner">
       <a href="/" class="brand">
-        <img src="/assets/icons/logo-mark.png" alt="CV" class="brand__logo" width="34" height="34" />
+        <img src="/assets/icons/logo-mark.png" alt="CV" class="brand__logo" width="34" height="34" decoding="async" />
         <span>Camilo Valencia</span>
       </a>
 
@@ -130,14 +239,15 @@
           <div class="hero__ctas">
             <a href="#reels" class="btn btn--primary">Ver 9 Reels &amp; Ads ↓</a>
             <a
-              href="https://wa.me/573057635072?text=Hola%20Camilo%2C%20vi%20tu%20portafolio%20en%20visualvalencia.com%20y%20quiero%20hablar%20sobre%20Video%20Ads."
+              href="https://wa.me/573057635072?text=Hola%20Camilo%2C%20vi%20tu%20portafolio%20en%20visualvalencia.com%20y%20quiero%20cotizar%20Video%20Ads%20con%20IA."
               target="_blank"
               rel="noopener noreferrer"
               class="btn btn--outline"
+              data-track="whatsapp_hero"
             >
               WhatsApp directo ↗
             </a>
-            <a href="/assets/Camilo_Valencia_CV.pdf" download class="btn btn--link">CV PDF ↓</a>
+            <a href="/assets/Camilo_Valencia_CV.pdf" download class="btn btn--link" data-placement="hero">CV PDF ↓</a>
           </div>
         </div>
 
@@ -153,7 +263,9 @@
                 loop
                 playsinline
                 preload="metadata"
-                poster="/assets/thumbs/hero_collage_poster.jpg"
+                width="560"
+                height="996"
+                poster="/assets/thumbs/hero_collage_poster.webp"
               >
                 <source src="/assets/hero-collage-loop-9x16.mp4?v=3" type="video/mp4" />
               </video>
@@ -172,11 +284,11 @@
       <div class="wrap logos__inner">
         <span class="logos__label">Trayectoria comprobada</span>
         <div class="logos__list">
-          <img src="/assets/brands/energia-nutritiva.png" alt="Energía Nutritiva · María Montemayor" class="brand-item brand-item--tall" />
-          <img src="/assets/brands/platzi.png?v=2" alt="Platzi (YC W15)" class="brand-item" />
-          <img src="/assets/brands/grupo-zea.png" alt="Grupo ZEA" class="brand-item brand-item--word" />
-          <img src="/assets/brands/teleamiga.png" alt="Canal Teleamiga" class="brand-item brand-item--tall" />
-          <img src="/assets/brands/los-libertadores.png" alt="Universidad Los Libertadores" class="brand-item brand-item--tall" />
+          <img src="/assets/brands/energia-nutritiva.png" alt="Energía Nutritiva · María Montemayor" class="brand-item brand-item--tall" width="164" height="68" decoding="async" />
+          <img src="/assets/brands/platzi.png?v=2" alt="Platzi (YC W15)" class="brand-item" width="1000" height="262" decoding="async" />
+          <img src="/assets/brands/grupo-zea.png" alt="Grupo ZEA" class="brand-item brand-item--word" width="398" height="48" decoding="async" />
+          <img src="/assets/brands/teleamiga.png" alt="Canal Teleamiga" class="brand-item brand-item--tall" width="134" height="64" decoding="async" />
+          <img src="/assets/brands/los-libertadores.png" alt="Universidad Los Libertadores" class="brand-item brand-item--tall" width="247" height="64" decoding="async" />
         </div>
       </div>
     </section>
@@ -218,7 +330,10 @@
         <div class="ab-grid">
           <article class="ab-card">
             <div class="ab-card__thumb">
-              <img src="/assets/thumbs/ad01_ctr26.jpg" alt="Variante A Direct Response 2.6% CTR" loading="lazy" />
+              <picture>
+                <source srcset="/assets/thumbs/ad01_ctr26.webp" type="image/webp" />
+                <img src="/assets/thumbs/ad01_ctr26.jpg" alt="Variante A Direct Response 2.6% CTR" width="560" height="996" loading="lazy" decoding="async" />
+              </picture>
               <span class="ab-badge">Variante A · 2.6% CTR</span>
               <button type="button" class="ab-play" data-play-id="ad-01" aria-label="Ver Variante A">▶ Ver Variante A</button>
             </div>
@@ -234,7 +349,10 @@
 
           <article class="ab-card">
             <div class="ab-card__thumb">
-              <img src="/assets/thumbs/ad02_hookb.jpg" alt="Variante B Hook Pregunta de Audiencia" loading="lazy" />
+              <picture>
+                <source srcset="/assets/thumbs/ad02_hookb.webp" type="image/webp" />
+                <img src="/assets/thumbs/ad02_hookb.jpg" alt="Variante B Hook Pregunta de Audiencia" width="560" height="996" loading="lazy" decoding="async" />
+              </picture>
               <span class="ab-badge">Variante B · Test Hook</span>
               <button type="button" class="ab-play" data-play-id="ad-02" aria-label="Ver Variante B">▶ Ver Variante B</button>
             </div>
@@ -274,7 +392,10 @@
 
         <div class="bio-card">
           <div class="bio-card__photo">
-            <img src="/assets/camilo-portrait.jpg?v=4" alt="Camilo Valencia — Productor Audiovisual" loading="lazy" />
+            <picture>
+              <source srcset="/assets/camilo-portrait.webp?v=4" type="image/webp" />
+              <img src="/assets/camilo-portrait.jpg?v=4" alt="Camilo Valencia — Productor Audiovisual" width="800" height="1000" loading="lazy" decoding="async" />
+            </picture>
           </div>
 
           <div class="bio-card__body">
@@ -292,7 +413,7 @@
             </div>
 
             <div class="bio-card__links">
-              <a href="/assets/Camilo_Valencia_CV.pdf" download class="btn btn--primary btn--sm">Descargar CV (PDF) ↓</a>
+              <a href="/assets/Camilo_Valencia_CV.pdf" download class="btn btn--primary btn--sm" data-placement="bio">Descargar CV (PDF) ↓</a>
               <a href="/cursos/" class="btn btn--outline btn--sm">Ver servicio de Cursos ↗</a>
               <a href="https://www.linkedin.com/in/visualvalencia" target="_blank" rel="noopener noreferrer" class="btn btn--outline btn--sm">LinkedIn ↗</a>
               <a href="https://drive.google.com/drive/folders/1DfHJcm6xiOnuvjHr-sg83CgrDENxqgx8?usp=sharing" target="_blank" rel="noopener noreferrer" class="btn btn--outline btn--sm">Drive completo ↗</a>
@@ -302,24 +423,56 @@
       </div>
     </section>
 
-    <!-- ================= FRICTIONLESS CRO INTAKE TO WHATSAPP ================= -->
+    <!-- ================= FRICTIONLESS CRO INTAKE TO WHATSAPP & EMAIL ================= -->
     <section id="contacto" class="section section--cta">
       <div class="wrap cta-box">
         <span class="kicker">Sin formularios largos · Respuesta rápida</span>
         <h2>¿Qué necesitas producir?</h2>
-        <p class="cta-box__sub">Elige tu objetivo y abre el chat de WhatsApp con el mensaje listo — o copia mi correo en 1 clic.</p>
+        <p class="cta-box__sub">Elige tu objetivo y abre WhatsApp o tu correo con el mensaje listo — o copia mi correo en 1 clic.</p>
 
         <div class="intent-grid" id="intentGrid" role="radiogroup" aria-label="Tipo de proyecto">
-          <button type="button" class="intent is-active" data-msg="Hola Camilo, vi visualvalencia.com y busco apoyo con Video Ads / Paid Media (hooks y Test A/B).">
+          <button
+            type="button"
+            class="intent is-active"
+            role="radio"
+            aria-checked="true"
+            data-intent-key="video_ads_paid"
+            data-email-subject="Cotización Video Ads / Paid Media — visualvalencia.com"
+            data-msg="Hola Camilo, vi visualvalencia.com y busco apoyo con Video Ads / Paid Media (hooks y Test A/B)."
+          >
             Video Ads / Paid Media
           </button>
-          <button type="button" class="intent" data-msg="Hola Camilo, vi visualvalencia.com y quiero explorar Video Ads con Inteligencia Artificial.">
+          <button
+            type="button"
+            class="intent"
+            role="radio"
+            aria-checked="false"
+            data-intent-key="ads_ia"
+            data-email-subject="Cotización Video Ads con Inteligencia Artificial — visualvalencia.com"
+            data-msg="Hola Camilo, vi visualvalencia.com y quiero explorar Video Ads con Inteligencia Artificial."
+          >
             Creativos &amp; Ads con IA
           </button>
-          <button type="button" class="intent" data-msg="Hola Camilo, vi visualvalencia.com y quiero cotizar la grabación o producción de un curso online.">
+          <button
+            type="button"
+            class="intent"
+            role="radio"
+            aria-checked="false"
+            data-intent-key="curso_online"
+            data-email-subject="Cotización Grabación o Producción de Curso Online — visualvalencia.com"
+            data-msg="Hola Camilo, vi visualvalencia.com y quiero cotizar la grabación o producción de un curso online."
+          >
             Grabar / Producir Curso Online
           </button>
-          <button type="button" class="intent" data-msg="Hola Camilo, vi visualvalencia.com y tenemos una oportunidad para un rol remoto en nuestro equipo.">
+          <button
+            type="button"
+            class="intent"
+            role="radio"
+            aria-checked="false"
+            data-intent-key="rol_remoto"
+            data-email-subject="Oportunidad Rol Remoto Performance Video Editor — visualvalencia.com"
+            data-msg="Hola Camilo, vi visualvalencia.com y tenemos una oportunidad para un rol remoto en nuestro equipo."
+          >
             Rol remoto en equipo
           </button>
         </div>
@@ -327,6 +480,9 @@
         <div class="cta-box__actions">
           <a id="waSmartBtn" href="https://wa.me/573057635072?text=Hola%20Camilo%2C%20vi%20visualvalencia.com%20y%20busco%20apoyo%20con%20Video%20Ads%20%2F%20Paid%20Media%20(hooks%20y%20Test%20A%2FB)." target="_blank" rel="noopener noreferrer" class="btn btn--primary btn--lg">
             Hablar por WhatsApp ahora ↗
+          </a>
+          <a id="emailSmartBtn" href="mailto:visualvalencia@gmail.com?subject=Cotizaci%C3%B3n%20Video%20Ads%20%2F%20Paid%20Media%20%E2%80%94%20visualvalencia.com&body=Hola%20Camilo%2C%20vi%20visualvalencia.com%20y%20busco%20apoyo%20con%20Video%20Ads%20%2F%20Paid%20Media%20(hooks%20y%20Test%20A%2FB)." class="btn btn--outline btn--lg">
+            Enviar correo listo ↗
           </a>
           <button type="button" class="btn btn--outline btn--lg" id="copyEmailBtn">
             Copiar visualvalencia@gmail.com
@@ -341,7 +497,7 @@
       <span>Camilo Valencia · Performance Video Ads &amp; Producción de Cursos · Bogotá (Remoto Global)</span>
       <div class="foot__links">
         <a href="/cursos/">Producción de Cursos</a>
-        <a href="mailto:visualvalencia@gmail.com">visualvalencia@gmail.com</a>
+        <a href="mailto:visualvalencia@gmail.com?subject=Cotizaci%C3%B3n%20Video%20Ads%20con%20IA%20%E2%80%94%20visualvalencia.com&body=Hola%20Camilo%2C%20vi%20visualvalencia.com%20y%20quiero%20cotizar%20Video%20Ads%20con%20IA.">visualvalencia@gmail.com</a>
         <a href="https://www.linkedin.com/in/visualvalencia" target="_blank" rel="noopener noreferrer">LinkedIn</a>
         <a href="https://drive.google.com/drive/folders/1DfHJcm6xiOnuvjHr-sg83CgrDENxqgx8?usp=sharing" target="_blank" rel="noopener noreferrer">Drive</a>
       </div>
@@ -369,6 +525,10 @@
     </div>
   </div>
 
-  <script src="/app.js?v=10"></script>
+  <script>
+    window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+  </script>
+  <script defer src="/_vercel/insights/script.js"></script>
+  <script defer src="/app.js?v=11"></script>
 </body>
 </html>
